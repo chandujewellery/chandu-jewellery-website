@@ -29,7 +29,8 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
       const badge = card.querySelector('.product-badge');
       if (badge) badge.textContent = info.stock || 'Confirm availability';
       const weight = card.querySelector('.product-weight');
-      if (weight) weight.textContent = 'Weight: ' + (info.weight || (category === 'anklets' ? '40–100 grams' : '15–50 grams'));
+      const titleWeight = name.match(/([\d.]+)\s*g/i)?.[1];
+      if (weight) weight.textContent = 'Weight: ' + (info.weight || (titleWeight ? titleWeight + ' grams' : (category === 'anklets' ? '40–100 grams' : '15–50 grams')));
       card.querySelector('.product-meta')?.remove();
       if (!card.querySelector('.offer-badge')) { const offer = document.createElement('span'); offer.className = 'offer-badge'; offer.textContent = '10% OFFER'; card.querySelector('.body')?.prepend(offer); }
     });
@@ -37,7 +38,8 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
       if (!detail.querySelector('.offer-note')) { const note = document.createElement('div'); note.className = 'offer-note'; note.textContent = '10% offer available · Final price confirmed on WhatsApp'; detail.querySelector('p')?.after(note); }
       const weightItem = [...detail.querySelectorAll('li')].find(item => item.textContent.toLowerCase().startsWith('weight:'));
       const pageInfo = window.ChanduProducts?.details(category, productName?.textContent.trim());
-      if (weightItem) weightItem.textContent = 'Weight: ' + (pageInfo?.weight || (category === 'anklets' ? '40–100 grams' : '15–50 grams'));
+      const pageTitleWeight = productName?.textContent.match(/([\d.]+)\s*g/i)?.[1];
+      if (weightItem) weightItem.textContent = 'Weight: ' + (pageInfo?.weight || (pageTitleWeight ? pageTitleWeight + ' grams' : (category === 'anklets' ? '40–100 grams' : '15–50 grams')));
       detail.querySelectorAll('li').forEach(item => { if (/^Purity:/i.test(item.textContent)) item.textContent = 'Purity: 70%'; if (/^Stock:/i.test(item.textContent)) item.textContent = 'Stock: Available'; });
       const list = detail.querySelector('ul');
       detail.querySelector('.pricing-info')?.remove();
