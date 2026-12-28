@@ -20,6 +20,8 @@
   document.title = name + ' | Chandu Jewellery';
   document.querySelector('meta[name="description"]').content = 'Enquire about ' + name + ' at Chandu Jewellery, Vizianagaram.';
   document.getElementById('name').textContent = name;
+  const summary = document.querySelector('#detail > div > p');
+  if (summary && item[3]) summary.textContent = item[3];
   document.getElementById('category').textContent = set.title;
   const photo = document.getElementById('photo');
   photo.src = 'assets/' + image; photo.alt = name;
