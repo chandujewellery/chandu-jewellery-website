@@ -75,6 +75,12 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
   });
 })();
 
+// The catalogue already has a dedicated “View product details” link.
+// Remove the duplicate injected accordion so each card stays clean.
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('#grid .product-more').forEach((details) => details.remove());
+});
+
 // Keep newly added catalogue sections available in the category selector.
 document.addEventListener('DOMContentLoaded', () => {
   const select = document.querySelector('.product-controls select');
