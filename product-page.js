@@ -31,7 +31,10 @@
   const bowlPhotos = /bowl/i.test(name) && /_1\.png$/.test(image)
     ? [image.replace(/_1\.png$/, '_2.png'), image.replace(/_1\.png$/, '_3.png'), image.replace(/_1\.png$/, '_4.png')]
     : [];
-  const galleryPhotos = info.photos?.length ? info.photos : (braceletPhotos.length ? braceletPhotos : bowlPhotos);
+  const standPhotos = /flower stand/i.test(name) && /_2\.png$/.test(image)
+    ? [image.replace(/_2\.png$/, '_1.png'), image.replace(/_2\.png$/, '_3.png'), image.replace(/_2\.png$/, '_4.png')]
+    : [];
+  const galleryPhotos = info.photos?.length ? info.photos : (braceletPhotos.length ? braceletPhotos : (bowlPhotos.length ? bowlPhotos : standPhotos));
   if (galleryPhotos.length) {
     const gallery = document.createElement('div');
     gallery.className = 'photo-thumbs';
