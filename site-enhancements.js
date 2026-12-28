@@ -89,3 +89,26 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!select.querySelector(`option[value="${value}"]`)) select.add(new Option(label, value));
   });
 });
+
+// Women’s bracelets use the women’s rate; gents bracelets retain ₹157/g.
+document.addEventListener('DOMContentLoaded', () => {
+  const product = document.querySelector('#name')?.textContent.trim() || '';
+  if (!/bracelet/i.test(product) || /gents/i.test(product)) return;
+  const box = document.querySelector('.price-selector');
+  if (!box) return;
+  const weight = box.querySelector('.weight-choice');
+  const discount = box.querySelector('.discount-choice');
+  const base = box.querySelector('.base-price');
+  const disc = box.querySelector('.discount-amount');
+  const total = box.querySelector('.calculated-price');
+  const saving = box.querySelector('.saving-message');
+  const update = () => {
+    const grams = Number(weight.value), subtotal = Math.round(grams * 350) + 100;
+    const percent = grams > 40 ? 15 : 10, amount = discount.checked ? Math.round(subtotal * percent / 100) : 0;
+    base.textContent = '₹' + Math.round(grams * 350);
+    disc.textContent = amount ? '−₹' + amount + ' (' + percent + '%)' : 'Apply ' + percent + '% offer';
+    total.textContent = '₹' + (subtotal - amount);
+    saving.textContent = amount ? 'You’ll save ₹' + amount + ' on this order!' : 'Select Apply discount to see your offer';
+  };
+  discount.addEventListener('change', update); weight.addEventListener('change', update); update();
+});
