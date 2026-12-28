@@ -29,20 +29,22 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
       const badge = card.querySelector('.product-badge');
       if (badge) badge.textContent = info.stock || 'Confirm availability';
       const weight = card.querySelector('.product-weight');
-      if (weight) weight.textContent = category === 'anklets' ? 'Weight: 40–100 grams' : 'Weight: 15–50 grams';
+      if (weight) weight.textContent = 'Weight: ' + (info.weight || (category === 'anklets' ? '40–100 grams' : '15–50 grams'));
       card.querySelector('.product-meta')?.remove();
       if (!card.querySelector('.offer-badge')) { const offer = document.createElement('span'); offer.className = 'offer-badge'; offer.textContent = '10% OFFER'; card.querySelector('.body')?.prepend(offer); }
     });
     document.querySelectorAll('#detail').forEach(detail => {
       if (!detail.querySelector('.offer-note')) { const note = document.createElement('div'); note.className = 'offer-note'; note.textContent = '10% offer available · Final price confirmed on WhatsApp'; detail.querySelector('p')?.after(note); }
       const weightItem = [...detail.querySelectorAll('li')].find(item => item.textContent.toLowerCase().startsWith('weight:'));
-      if (weightItem) weightItem.textContent = category === 'anklets' ? 'Weight: 40–100 grams' : 'Weight: 15–50 grams';
+      const pageInfo = window.ChanduProducts?.details(category, productName?.textContent.trim());
+      if (weightItem) weightItem.textContent = 'Weight: ' + (pageInfo?.weight || (category === 'anklets' ? '40–100 grams' : '15–50 grams'));
       detail.querySelectorAll('li').forEach(item => { if (/^Purity:/i.test(item.textContent)) item.textContent = 'Purity: 70%'; if (/^Stock:/i.test(item.textContent)) item.textContent = 'Stock: Available'; });
       const list = detail.querySelector('ul');
       detail.querySelector('.pricing-info')?.remove();
       if (list && !detail.querySelector('.price-selector')) {
         const box = document.createElement('div'); box.className = 'price-selector';
-        const weights = category === 'anklets' ? [40,50,60,70,80,90,100] : [15,20,25,30,35,40,45,50];
+        const fixedWeight = pageInfo?.weight ? Number.parseFloat(pageInfo.weight) : null;
+        const weights = fixedWeight ? [fixedWeight] : (category === 'anklets' ? [40,50,60,70,80,90,100] : [15,20,25,30,35,40,45,50]);
         box.innerHTML = '<label>Choose weight <select class="weight-choice">' + weights.map(w => '<option value="' + w + '">' + w + ' grams</option>').join('') + '</select></label><label class="apply-discount"><input type="checkbox" class="discount-choice"> <span>Apply discount</span></label><div class="price-breakdown"><div>Product amount <span class="base-price"></span></div><div>Making charges <span>₹100</span></div><div class="discount-row">Discount <span class="discount-amount"></span></div><hr><strong>Total amount <span class="calculated-price"></span></strong><em class="saving-message"></em></div>';
         detail.querySelector('p')?.after(box);
         const weight = box.querySelector('.weight-choice'), apply = box.querySelector('.discount-choice'), base = box.querySelector('.base-price'), discountAmount = box.querySelector('.discount-amount'), total = box.querySelector('.calculated-price'), saving = box.querySelector('.saving-message'), enquiry = detail.querySelector('#enquire');
