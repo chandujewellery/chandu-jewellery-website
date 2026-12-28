@@ -28,8 +28,8 @@
   const braceletPhotos = category === 'bracelets' && /bracelet/i.test(name)
     ? [image.replace(/-2\.png$/, '-1.png'), image.replace(/-2\.png$/, '-3.png'), image.replace(/-2\.png$/, '-4.png')]
     : [];
-  const bowlPhotos = /bowl/i.test(name) && /_2\.png$/.test(image)
-    ? [image.replace(/_2\.png$/, '_1.png'), image.replace(/_2\.png$/, '_3.png'), image.replace(/_2\.png$/, '_4.png')]
+  const bowlPhotos = /bowl/i.test(name) && /_1\.png$/.test(image)
+    ? [image.replace(/_1\.png$/, '_2.png'), image.replace(/_1\.png$/, '_3.png'), image.replace(/_1\.png$/, '_4.png')]
     : [];
   const galleryPhotos = info.photos?.length ? info.photos : (braceletPhotos.length ? braceletPhotos : bowlPhotos);
   if (galleryPhotos.length) {
