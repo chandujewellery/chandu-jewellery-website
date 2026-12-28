@@ -25,15 +25,15 @@
   photo.src = 'assets/' + image; photo.alt = name;
   if (info.photos?.length) {
     const gallery = document.createElement('div');
-    gallery.style.cssText = 'display:flex;gap:8px;flex-wrap:wrap';
+    gallery.className = 'photo-thumbs';
     [image, ...info.photos].forEach((file, index) => {
       const button = document.createElement('button');
-      button.type = 'button'; button.textContent = 'Photo ' + (index + 1);
-      button.style.cssText = 'padding:8px 12px;border:1px solid #d8a66f;border-radius:12px;background:#21151c;color:#fff';
+      button.type = 'button'; button.title = 'View photo ' + (index + 1);
+      button.innerHTML = '<img src="assets/' + file + '" alt="Photo ' + (index + 1) + '">';
       button.onclick = () => { photo.src = 'assets/' + file; };
       gallery.appendChild(button);
     });
-    const frame = document.createElement('div');
+    const frame = document.createElement('div'); frame.className = 'photo-gallery';
     photo.before(frame); frame.append(photo, gallery);
   }
   document.getElementById('back').href = 'catalogue.html?category=' + encodeURIComponent(category);
