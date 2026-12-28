@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
   if (!grid || grid.querySelector('[data-category="bracelets"]')) return;
   var card = document.createElement('article');
   card.className = 'card'; card.dataset.category = 'bracelets';
-  card.innerHTML = '<div class="icon">◈</div><div><h3>Silver Bracelets</h3><p>Women’s and gents silver bracelets in multiple weights.</p><a class="product-details-link" href="catalogue.html?category=bracelets">VIEW COLLECTION →</a></div>';
+  card.innerHTML = '<img class="collection-photo" src="assets/bracelets/Bracelet_7.44g-2.png" alt="Silver Bracelets"><div class="icon">◈</div><div><h3>Silver Bracelets</h3><p>Women’s and gents silver bracelets in multiple weights.</p></div>';
   grid.appendChild(card);
 });
 </script>
@@ -114,6 +114,7 @@ document.addEventListener('DOMContentLoaded', function () {
       'Chains & Lockets':[['Classic Silver Chain','commons-chain.webp'],['Silver Pendant Locket','locket.webp'],['Silver Heart Locket','locket.webp']],
       'Silver Anklets':[['Traditional Silver Anklets','gallery-ornament-3.avif'],['Designer Payal','gallery-anklets.webp'],['Bell Anklets','gallery-ornament-3.avif']],
       'Silver Gifts':[['Silver Bowl Gift','baby-bowl.webp'],['Silver Glass Gift','baby-glass.webp'],['Silver Kundulu Gift','kundulu.webp']],
+      'Silver Bracelets':[['Women’s Sterling Silver Bracelet · 7.44g','bracelets/Bracelet_7.44g-2.png'],['Women’s Sterling Silver Bracelet · 8.20g','bracelets/Bracelet_8.20g-2.png'],['Women’s Sterling Silver Bracelet · 21.83g','bracelets/Bracelet_21.83g-2.png'],['Gents Silver Bracelet · 13.69g','bracelets/Gents_Bracelet_13.69g-2.png'],['Gents Silver Bracelet · 17.28g','bracelets/Gents_Bracelet_17.28g-2.png'],['Gents Silver Bracelet · 32.80g','bracelets/Bracelet_32.80g-2.png']],
       'Special Orders':[['Wedding Silver Gift Set','couple-rings.webp'],['Baby Silver Gift Set','baby-bowl.webp'],['Pooja Silver Kundulu','kundulu.webp']]
     };
     function openCatalog(name){
