@@ -37,7 +37,10 @@
   const kalashPhotos = /kalash|lota/i.test(name) && /_1\.png$/.test(image)
     ? [image.replace(/_1\.png$/, '_2.png'), image.replace(/_1\.png$/, '_3.png'), image.replace(/_1\.png$/, '_4.png')]
     : [];
-  const galleryPhotos = info.photos?.length ? info.photos : (braceletPhotos.length ? braceletPhotos : (bowlPhotos.length ? bowlPhotos : (standPhotos.length ? standPhotos : kalashPhotos)));
+  const platePhotos = /thambulam plate/i.test(name) && /_1\.png$/.test(image)
+    ? [image.replace(/_1\.png$/, '_2.png'), image.replace(/_1\.png$/, '_3.png'), image.replace(/_1\.png$/, '_4.png')]
+    : [];
+  const galleryPhotos = info.photos?.length ? info.photos : (braceletPhotos.length ? braceletPhotos : (bowlPhotos.length ? bowlPhotos : (standPhotos.length ? standPhotos : (kalashPhotos.length ? kalashPhotos : platePhotos))));
   if (galleryPhotos.length) {
     const gallery = document.createElement('div');
     gallery.className = 'photo-thumbs';
