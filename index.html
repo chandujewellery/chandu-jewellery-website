@@ -186,3 +186,6 @@ document.addEventListener('DOMContentLoaded', function () {
     outline-offset: 3px;
   }
 </style>
+<script>
+document.addEventListener('DOMContentLoaded',function(){var grid=document.querySelector('#new-arrivals .extra-grid');if(!grid)return;var items=[['Premium Gents Kada · 14.81g','Premium_Gents_Kada_Bracelet_14.81g','14.81'],['Premium Gents Kada · 16.80g','Premium_Gents_Kada_Bracelet_16.80g','16.80'],['Premium Gents Kada · 16.88g','Premium_Gents_Kada_Bracelet_16.88g','16.88'],['Premium Gents Kada · 27.55g','Premium_Gents_Kada_Bracelet_27.55g','27.55'],['Premium Gents Kada · 30.95g','Premium_Gents_Kada_Bracelet_30.95g','30.95']];grid.innerHTML=items.map(function(item){var slug=item[0].toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''),img='assets/kadas/'+item[1]+'-2.png',link='product.html?category=gents&product='+slug;return '<article class="extra-card"><img loading="lazy" decoding="async" src="'+img+'" alt="'+item[0]+'"><span class="status new">NEW ARRIVAL</span><h3>'+item[0]+'</h3><p>Weight: '+item[2]+' grams · Silver kada for men.</p><div class="extra-actions"><a href="'+link+'">View product</a><a href="https://wa.me/918328634845?text='+encodeURIComponent('Hello Chandu Jewellery, I want '+item[0]+'. Product link: '+location.origin+'/'+link)+'">WhatsApp Enquiry</a></div></article>'}).join('')});
+</script>

@@ -14,6 +14,11 @@ window.ChanduProducts = (() => {
       ['Gents Silver Bracelet · 17.28g','bracelets/Gents_Bracelet_17.28g-2.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 17.28 గ్రాములు','A refined silver bracelet with a polished, contemporary pattern. The balanced design adds character without feeling heavy. Suitable for daily wear, celebrations and meaningful gifts.']
     ]},
     gents: {title:'Gents Jewellery', te:'జెంట్స్ ఆభరణాలు', items:[
+      ['Premium Gents Kada · 14.81g','kadas/Premium_Gents_Kada_Bracelet_14.81g-2.png','ప్రీమియం జెంట్స్ కడా · 14.81 గ్రాములు','A premium silver kada with a bold, polished design for men.'],
+      ['Premium Gents Kada · 16.80g','kadas/Premium_Gents_Kada_Bracelet_16.80g-2.png','ప్రీమియం జెంట్స్ కడా · 16.80 గ్రాములు','A refined silver kada designed for confident everyday and occasion wear.'],
+      ['Premium Gents Kada · 16.88g','kadas/Premium_Gents_Kada_Bracelet_16.88g-2.png','ప్రీమియం జెంట్స్ కడా · 16.88 గ్రాములు','A strong silver kada with a clean finish and contemporary character.'],
+      ['Premium Gents Kada · 27.55g','kadas/Premium_Gents_Kada_Bracelet_27.55g-2.png','ప్రీమియం జెంట్స్ కడా · 27.55 గ్రాములు','A substantial silver kada that makes a distinguished statement.'],
+      ['Premium Gents Kada · 30.95g','kadas/Premium_Gents_Kada_Bracelet_30.95g-2.png','ప్రీమియం జెంట్స్ కడా · 30.95 గ్రాములు','A premium-weight silver kada with a timeless masculine look.'],
       ['Gents Silver Bracelet · 32.80g','bracelets/Bracelet_32.80g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 32.80 గ్రాములు'],
       ['Gents Silver Bracelet · 13.69g','bracelets/Gents_Bracelet_13.69g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 13.69 గ్రాములు'],
       ['Gents Silver Bracelet · 17.28g','bracelets/Gents_Bracelet_17.28g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 17.28 గ్రాములు']
