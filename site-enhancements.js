@@ -114,3 +114,18 @@ document.addEventListener('DOMContentLoaded', () => {
   };
   discount.addEventListener('change', update); weight.addEventListener('change', update); update();
 });
+
+// Fixed-weight products should not show the future weight-variation selector.
+document.addEventListener('DOMContentLoaded', () => {
+  const title = document.querySelector('#name')?.textContent || '';
+  const grams = title.match(/([\d.]+)\s*g/i)?.[1];
+  const box = document.querySelector('.price-selector');
+  if (!grams || !box) return;
+  const select = box.querySelector('.weight-choice');
+  if (select) {
+    select.innerHTML = '<option value="' + grams + '">' + grams + ' grams</option>';
+    select.value = grams;
+    select.closest('label')?.setAttribute('hidden', '');
+    select.dispatchEvent(new Event('change', {bubbles:true}));
+  }
+});
