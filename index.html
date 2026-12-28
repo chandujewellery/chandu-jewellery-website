@@ -22,6 +22,12 @@ document.addEventListener('DOMContentLoaded', function () {
     kada.innerHTML = '<img class="collection-photo" src="assets/kadas/Premium_Gents_Kada_Bracelet_14.81g-2.png" alt="Premium Gents Kada"><div class="icon">◈</div><div><h3>Premium Gents Kada</h3><p>Premium silver kadas for men in multiple weights.</p></div>';
     grid.appendChild(kada);
   }
+  if (!grid.querySelector('[data-category="silver-glasses"]')) {
+    var glasses = document.createElement('article');
+    glasses.className = 'card'; glasses.dataset.category = 'silver-glasses';
+    glasses.innerHTML = '<img class="collection-photo" src="assets/glasses/Glasses_28.10g/Glasses_28.10g_2.png" alt="Silver Glasses"><div class="icon">◈</div><div><h3>Silver Glasses</h3><p>Elegant silver glasses for pooja, gifting and special occasions.</p></div>';
+    grid.appendChild(glasses);
+  }
 });
 </script>
 <script>document.addEventListener('DOMContentLoaded',function(){var grid=document.querySelector('#collection .grid');if(!grid||grid.querySelector('[data-category="panchamukhi-deepam-stands"]'))return;var card=document.createElement('article');card.className='card';card.dataset.category='panchamukhi-deepam-stands';card.innerHTML='<img class="collection-photo" src="assets/deepam-stands/Panchamukhi_Deepam_59.57g_2.png" alt="Panchamukhi Deepam Stands"><div class="icon">◈</div><div><h3>Panchamukhi Deepam Stands</h3><p>Traditional silver deepam stands for pooja and auspicious gifting.</p></div>';grid.appendChild(card);});</script>
@@ -126,6 +132,7 @@ document.addEventListener('DOMContentLoaded', function () {
       'Silver Bracelets':[['Women’s Sterling Silver Bracelet · 7.44g','bracelets/Bracelet_7.44g-2.png'],['Women’s Sterling Silver Bracelet · 8.20g','bracelets/Bracelet_8.20g-2.png'],['Women’s Sterling Silver Bracelet · 21.83g','bracelets/Bracelet_21.83g-2.png'],['Gents Silver Bracelet · 13.69g','bracelets/Gents_Bracelet_13.69g-2.png'],['Gents Silver Bracelet · 17.28g','bracelets/Gents_Bracelet_17.28g-2.png'],['Gents Silver Bracelet · 32.80g','bracelets/Bracelet_32.80g-2.png']],
       'Special Orders':[['Wedding Silver Gift Set','couple-rings.webp'],['Baby Silver Gift Set','baby-bowl.webp'],['Pooja Silver Kundulu','kundulu.webp']],
       'Panchamukhi Deepam Stands':[['Deepam Stand · 20.70g','deepam-stands/Deepam_Stands_20.70g_2.png'],['Deepam Stand · 22.16g','deepam-stands/Deepam_Stands_22.16g_2.png'],['Deepam Stand · 24.06g','deepam-stands/Deepam_Stands_24.06g_2.png'],['Deepam Stand · 58.78g','deepam-stands/Deepam_Stands_58.78g_2.png'],['Panchamukhi Deepam · 59.57g','deepam-stands/Panchamukhi_Deepam_59.57g_2.png']],
+      'Silver Glasses':[['Silver Glass · 28.10g','glasses/Glasses_28.10g/Glasses_28.10g_2.png'],['Silver Glass · 41.19g','glasses/Glasses_41.19g/Glasses_41.19g_2.png'],['Silver Glass · 41.85g','glasses/Glasses_41.85g/Glasses_41.85g_2.png']],
       'Premium Gents Kada':[['Premium Gents Kada · 14.81g','kadas/Premium_Gents_Kada_Bracelet_14.81g-2.png'],['Premium Gents Kada · 16.80g','kadas/Premium_Gents_Kada_Bracelet_16.80g-2.png'],['Premium Gents Kada · 16.88g','kadas/Premium_Gents_Kada_Bracelet_16.88g-2.png'],['Premium Gents Kada · 27.55g','kadas/Premium_Gents_Kada_Bracelet_27.55g-2.png'],['Premium Gents Kada · 30.95g','kadas/Premium_Gents_Kada_Bracelet_30.95g-2.png']]
     };
     function openCatalog(name){
@@ -142,7 +149,7 @@ document.addEventListener('DOMContentLoaded', function () {
 </script>
 <script>
   document.addEventListener('DOMContentLoaded',function(){
-    var routes={'Chains & Lockets':'chains','Silver Anklets':'anklets','Silver Gifts':'gifts','Special Orders':'orders'};
+    var routes={'Chains & Lockets':'chains','Silver Anklets':'anklets','Silver Gifts':'gifts','Silver Glasses':'silver-glasses','Special Orders':'orders'};
     document.querySelectorAll('#collection .card,#categories .card').forEach(function(card){card.addEventListener('click',function(e){var name=(card.querySelector('h3')||{}).textContent.trim();var key=routes[name]||((name.indexOf('Women')>=0)?'women':(name.indexOf('Wedding')>=0)?'wedding':(name.indexOf('Baby')>=0)?'baby':(name.indexOf('Articles')>=0)?'articles':null);if(key){e.preventDefault();window.location.href='catalogue.html?category='+key;}});});
   });
 </script>
