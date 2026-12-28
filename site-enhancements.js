@@ -87,7 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
 document.addEventListener('DOMContentLoaded', () => {
   const select = document.querySelector('.product-controls select');
   if (!select) return;
-  [['bracelets', 'Silver Bracelets'], ['gents', 'Gents Jewellery'], ['premium-gents-kada', 'Premium Gents Kada']].forEach(([value, label]) => {
+  [['bracelets', 'Silver Bracelets'], ['gents', 'Gents Jewellery'], ['premium-gents-kada', 'Premium Gents Kada'], ['panchamukhi-deepam-stands', 'Panchamukhi Deepam Stands']].forEach(([value, label]) => {
     if (!select.querySelector(`option[value="${value}"]`)) select.add(new Option(label, value));
   });
 });
