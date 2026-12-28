@@ -25,10 +25,14 @@
   document.getElementById('category').textContent = set.title;
   const photo = document.getElementById('photo');
   photo.src = 'assets/' + image; photo.alt = name;
-  if (info.photos?.length) {
+  const braceletPhotos = category === 'bracelets' && /bracelet/i.test(name)
+    ? [image.replace(/-2\.png$/, '-1.png'), image.replace(/-2\.png$/, '-3.png'), image.replace(/-2\.png$/, '-4.png')]
+    : [];
+  const galleryPhotos = info.photos?.length ? info.photos : braceletPhotos;
+  if (galleryPhotos.length) {
     const gallery = document.createElement('div');
     gallery.className = 'photo-thumbs';
-    [image, ...info.photos].forEach((file, index) => {
+    [image, ...galleryPhotos].forEach((file, index) => {
       const button = document.createElement('button');
       button.type = 'button'; button.title = 'View photo ' + (index + 1);
       button.innerHTML = '<img src="assets/' + file + '" alt="Photo ' + (index + 1) + '">';
