@@ -5,6 +5,19 @@ window.ChanduProducts = (() => {
     anklets: {title:'Silver Anklets', te:'వెండి పట్టీలు', items:[['Traditional Silver Anklets','commons-anklets.webp','సాంప్రదాయ వెండి పట్టీలు'],['Designer Payal','gallery-anklets.webp','డిజైనర్ పాయల్'],['Bell Anklets','gallery-ornament-3.avif','గంటల పట్టీలు']]},
     gifts: {title:'Silver Gifts', te:'వెండి బహుమతులు', items:[['Silver Bowl Gift','baby-bowl.webp','వెండి గిన్నె బహుమతి'],['Silver Glass Gift','baby-glass.webp','వెండి గ్లాసు బహుమతి'],['Silver Kundulu Gift','kundulu.webp','వెండి కుండ బహుమతి']]},
     women: {title:'Women’s Jewellery', te:'మహిళల ఆభరణాలు', items:[['Daily Wear Silver Chain','gallery-chain.webp','రోజువారీ వెండి చైన్'],['Women’s Silver Locket','locket.webp','మహిళల వెండి లాకెట్'],['Traditional Silver Anklet','gallery-anklets.webp','సాంప్రదాయ వెండి పట్టీ']]},
+    bracelets: {title:'Silver Bracelets', te:'వెండి బ్రేస్‌లెట్లు', items:[
+      ['Women’s Silver Bracelet · 7.44g','bracelets/Bracelet_7.44g-1.png','మహిళల వెండి బ్రేస్‌లెట్ · 7.44 గ్రాములు'],
+      ['Women’s Silver Bracelet · 8.20g','bracelets/Bracelet_8.20g-1.png','మహిళల వెండి బ్రేస్‌లెట్ · 8.20 గ్రాములు'],
+      ['Women’s Silver Bracelet · 21.83g','bracelets/Bracelet_21.83g-1.png','మహిళల వెండి బ్రేస్‌లెట్ · 21.83 గ్రాములు'],
+      ['Gents Silver Bracelet · 32.80g','bracelets/Bracelet_32.80g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 32.80 గ్రాములు'],
+      ['Gents Silver Bracelet · 13.69g','bracelets/Gents_Bracelet_13.69g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 13.69 గ్రాములు'],
+      ['Gents Silver Bracelet · 17.28g','bracelets/Gents_Bracelet_17.28g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 17.28 గ్రాములు']
+    ]},
+    gents: {title:'Gents Jewellery', te:'జెంట్స్ ఆభరణాలు', items:[
+      ['Gents Silver Bracelet · 32.80g','bracelets/Bracelet_32.80g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 32.80 గ్రాములు'],
+      ['Gents Silver Bracelet · 13.69g','bracelets/Gents_Bracelet_13.69g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 13.69 గ్రాములు'],
+      ['Gents Silver Bracelet · 17.28g','bracelets/Gents_Bracelet_17.28g-1.png','జెంట్స్ వెండి బ్రేస్‌లెట్ · 17.28 గ్రాములు']
+    ]},
     wedding: {title:'Wedding Gifts', te:'వివాహ బహుమతులు', items:[['Wedding Silver Gift Set','kundulu.webp','వివాహ వెండి బహుమతి సెట్'],['Silver Couple Rings','couple-rings.webp','వెండి జంట ఉంగరాలు'],['Traditional Wedding Silver Bowl','baby-bowl.webp','సాంప్రదాయ వివాహ వెండి గిన్నె']]},
     baby: {title:'Baby Gifts', te:'బేబీ బహుమతులు', items:[['Baby Silver Bowl','baby-bowl.webp','బేబీ వెండి గిన్నె'],['Baby Silver Glass','baby-glass.webp','బేబీ వెండి గ్లాసు'],['Baby Function Gift','kundulu.webp','బేబీ ఫంక్షన్ బహుమతి']]},
     articles: {title:'Silver Articles', te:'వెండి వస్తువులు', items:[['Silver Bowl','baby-bowl.webp','వెండి గిన్నె'],['Silver Glass','baby-glass.webp','వెండి గ్లాసు'],['Silver Kundulu','kundulu.webp','వెండి కుండ']]},

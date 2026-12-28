@@ -166,5 +166,14 @@ window.CHANDU_INVENTORY = {
     "purity": null,
     "stock": null,
     "photos": []
-  }
+  },
+  "bracelets/women-s-silver-bracelet-7-44g": {"code":"BRACELETS-WOMEN-SILVER-BRACELET-7-44G","weight":"7.44 grams","purity":"70%","stock":"Available","photos":["bracelets/Bracelet_7.44g-2.png","bracelets/Bracelet_7.44g-3.png","bracelets/Bracelet_7.44g-4.png"]},
+  "bracelets/women-s-silver-bracelet-8-20g": {"code":"BRACELETS-WOMEN-SILVER-BRACELET-8-20G","weight":"8.20 grams","purity":"70%","stock":"Available","photos":["bracelets/Bracelet_8.20g-2.png","bracelets/Bracelet_8.20g-3.png","bracelets/Bracelet_8.20g-4.png"]},
+  "bracelets/women-s-silver-bracelet-21-83g": {"code":"BRACELETS-WOMEN-SILVER-BRACELET-21-83G","weight":"21.83 grams","purity":"70%","stock":"Available","photos":["bracelets/Bracelet_21.83g-2.png","bracelets/Bracelet_21.83g-3.png","bracelets/Bracelet_21.83g-4.png"]},
+  "bracelets/gents-silver-bracelet-32-80g": {"code":"BRACELETS-GENTS-SILVER-BRACELET-32-80G","weight":"32.80 grams","purity":"70%","stock":"Available","photos":["bracelets/Bracelet_32.80g-2.png","bracelets/Bracelet_32.80g-3.png","bracelets/Bracelet_32.80g-4.png"]},
+  "bracelets/gents-silver-bracelet-13-69g": {"code":"BRACELETS-GENTS-SILVER-BRACELET-13-69G","weight":"13.69 grams","purity":"70%","stock":"Available","photos":["bracelets/Gents_Bracelet_13.69g-2.png","bracelets/Gents_Bracelet_13.69g-3.png","bracelets/Gents_Bracelet_13.69g-4.png"]},
+  "bracelets/gents-silver-bracelet-17-28g": {"code":"BRACELETS-GENTS-SILVER-BRACELET-17-28G","weight":"17.28 grams","purity":"70%","stock":"Available","photos":["bracelets/Gents_Bracelet_17.28g-2.png","bracelets/Gents_Bracelet_17.28g-3.png","bracelets/Gents_Bracelet_17.28g-4.png"]},
+  "gents/gents-silver-bracelet-32-80g": {"code":"GENTS-GENTS-SILVER-BRACELET-32-80G","weight":"32.80 grams","purity":"70%","stock":"Available","photos":["bracelets/Bracelet_32.80g-2.png","bracelets/Bracelet_32.80g-3.png","bracelets/Bracelet_32.80g-4.png"]},
+  "gents/gents-silver-bracelet-13-69g": {"code":"GENTS-GENTS-SILVER-BRACELET-13-69G","weight":"13.69 grams","purity":"70%","stock":"Available","photos":["bracelets/Gents_Bracelet_13.69g-2.png","bracelets/Gents_Bracelet_13.69g-3.png","bracelets/Gents_Bracelet_13.69g-4.png"]},
+  "gents/gents-silver-bracelet-17-28g": {"code":"GENTS-GENTS-SILVER-BRACELET-17-28G","weight":"17.28 grams","purity":"70%","stock":"Available","photos":["bracelets/Gents_Bracelet_17.28g-2.png","bracelets/Gents_Bracelet_17.28g-3.png","bracelets/Gents_Bracelet_17.28g-4.png"]}
 };

@@ -72,3 +72,12 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
     if (event.target.matches('#enquiry-form, .form')) window.gtag?.('event', 'enquiry_submit', {channel:'form'});
   });
 })();
+
+// Keep newly added catalogue sections available in the category selector.
+document.addEventListener('DOMContentLoaded', () => {
+  const select = document.querySelector('.product-controls select');
+  if (!select) return;
+  [['bracelets', 'Silver Bracelets'], ['gents', 'Gents Jewellery']].forEach(([value, label]) => {
+    if (!select.querySelector(`option[value="${value}"]`)) select.add(new Option(label, value));
+  });
+});
