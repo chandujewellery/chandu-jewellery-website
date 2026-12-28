@@ -41,7 +41,7 @@ window.ChanduProducts = (() => {
   const details = (category, name) => ({
     code: category.toUpperCase() + '-' + slug(name).toUpperCase(),
     weight: null, purity: null, stock: null, photos: [],
-    ...inventory[category + '/' + slug(name)]
+    ...(inventory[category + '/' + slug(name)] || (category === 'premium-gents-kada' ? inventory['gents/' + slug(name)] : {}))
   });
   const link = (category, name) => {
     const url = new URL('product.html', document.baseURI);
