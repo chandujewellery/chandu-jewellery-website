@@ -15,6 +15,8 @@
 }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
+.premium-gallery-card { height: 165px !important; aspect-ratio: 4 / 3 !important; }
+.premium-gallery-card img { height: 100% !important; object-fit: contain !important; }
 @media (max-width: 700px) {
   body:not(:has(.product-controls)) nav .brand { max-width: 250px; }
   body:not(:has(.product-controls)) nav .brand strong { font-size: 28px !important; line-height: 1; white-space: nowrap; }
@@ -28,7 +30,7 @@
 }
 @media (max-width: 760px) {
   .premium-gallery { display: grid !important; grid-template-columns: 1fr !important; gap: 18px !important; column-count: initial !important; }
-  .premium-gallery-card { display: block !important; width: 100% !important; margin: 0 !important; break-inside: auto !important; }
+  .premium-gallery-card { display: block !important; width: 100% !important; height: 220px !important; margin: 0 !important; break-inside: auto !important; }
   nav { position: relative; min-height: 88px; height: auto !important; padding: 12px 190px 12px 0; gap: 8px; }
   nav .brand { min-width: 0; max-width: 190px; gap: 8px; }
   nav .brand strong { font-size: 18px !important; line-height: 1.05; white-space: normal; }
