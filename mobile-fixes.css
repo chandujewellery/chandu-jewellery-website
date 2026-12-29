@@ -1,5 +1,13 @@
 /* Keep small screens and the enquiry assistant usable. */
 .premium-gallery-card img { object-fit: contain !important; object-position: center !important; background: transparent; }
+@media (max-width: 700px) {
+  body:has(.product-controls) header.wrap { position: relative; min-height: 104px; padding: 14px 118px 14px 16px; align-items: center; }
+  body:has(.product-controls) header .brand { min-width: 0; max-width: 185px; font-size: 22px; line-height: 1; }
+  body:has(.product-controls) header .brand strong { font-size: 19px !important; }
+  body:has(.product-controls) header .brand small { font-size: 7px; letter-spacing: 1px; white-space: nowrap; }
+  body:has(.product-controls) header .back { position: absolute; right: 78px; top: 25px; max-width: 92px; padding: 9px 10px; line-height: 1.2; text-align: center; }
+  body:has(.product-controls) .lang-toggle { top: 18px !important; right: 12px !important; }
+}
 @media (max-width: 760px) {
   nav { position: relative; min-height: 88px; height: auto !important; padding: 12px 190px 12px 0; gap: 8px; }
   nav .brand { min-width: 0; max-width: 190px; gap: 8px; }
