@@ -2,8 +2,8 @@
 .premium-gallery-card img { object-fit: contain !important; object-position: center !important; background: transparent; }
 @media (max-width: 700px) {
   body:has(.product-controls) header.wrap { position: relative; min-height: 104px; padding: 14px 118px 14px 16px; align-items: center; }
-  body:has(.product-controls) header .brand { min-width: 0; max-width: 205px; font-size: 18px; line-height: 1; }
-  body:has(.product-controls) header .brand strong { font-size: 17px !important; white-space: nowrap; letter-spacing: 0; }
+  body:has(.product-controls) header .brand { min-width: 0; max-width: 150px; font-size: 18px; line-height: 1.05; }
+  body:has(.product-controls) header .brand strong { display: block; max-width: 125px; font-size: 20px !important; line-height: .82; white-space: normal; letter-spacing: 0; }
   body:has(.product-controls) header .brand small { font-size: 7px; letter-spacing: 1px; white-space: nowrap; }
   body:has(.product-controls) header .back { position: absolute; right: 78px; top: 25px; max-width: 92px; padding: 9px 10px; line-height: 1.2; text-align: center; }
   body:has(.product-controls) .lang-toggle { top: 18px !important; right: 12px !important; }
