@@ -8,6 +8,10 @@
   .premium-gallery{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
   .premium-gallery-card{height:auto!important;min-height:0;aspect-ratio:auto!important;display:block;width:100%;margin:0;break-inside:auto}
   .premium-gallery-card img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+  .premium-gallery-card:has(img[alt="Silver pooja kalash"]),
+  .premium-gallery-card:has(img[alt="Silver thambulam plate"]){height:165px!important}
+  .premium-gallery-card:has(img[alt="Silver pooja kalash"]) img,
+  .premium-gallery-card:has(img[alt="Silver thambulam plate"]) img{height:100%!important;object-fit:contain!important}
 }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
