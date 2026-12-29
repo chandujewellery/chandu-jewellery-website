@@ -5,9 +5,9 @@
   #categories .grid{gap:24px}
   #collection .card,#categories .card{min-height:360px}
   #gallery .section-head{margin-bottom:28px}
-  .premium-gallery{display:block!important;column-count:3;column-gap:24px}
-  .premium-gallery-card{height:auto!important;min-height:0;aspect-ratio:auto!important;display:inline-block;width:100%;margin:0 0 24px;break-inside:avoid}
-  .premium-gallery-card img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+  .premium-gallery{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+  .premium-gallery-card{height:260px!important;min-height:0;aspect-ratio:4/3!important;display:block;width:100%;margin:0;break-inside:auto}
+  .premium-gallery-card img{height:100%!important;aspect-ratio:auto!important;object-fit:contain!important}
 }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
