@@ -1,4 +1,14 @@
 /* Keep small screens and the enquiry assistant usable. */
+.inventory-photo-preview{display:flex;gap:5px;align-items:center}
+@media (min-width: 761px) {
+  #collection .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+  #categories .grid{gap:24px}
+  #collection .card,#categories .card{min-height:360px}
+  #gallery .section-head{margin-bottom:28px}
+  .premium-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+  .premium-gallery-card{height:auto!important;min-height:0;aspect-ratio:auto!important}
+  .premium-gallery-card img{height:auto!important;aspect-ratio:auto!important;object-fit:contain!important}
+}
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
 @media (max-width: 700px) {

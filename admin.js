@@ -56,7 +56,7 @@
   }
   select.onchange = load; load();
   const inventoryList = document.createElement('div');
-  inventoryList.innerHTML = '<h3>Available inventory</h3><div class="scroll"><table><thead><tr><th>Product</th><th>Weight</th><th>Purity</th><th>Stock</th></tr></thead><tbody></tbody></table></div>';
+  inventoryList.innerHTML = '<h3>Available inventory</h3><div class="scroll"><table><thead><tr><th>Photo</th><th>Product</th><th>Weight</th><th>Purity</th><th>Stock</th></tr></thead><tbody></tbody></table></div>';
   $('#inventory-form').before(inventoryList);
   const inventoryBody = inventoryList.querySelector('tbody');
   function renderInventoryList() {
@@ -67,6 +67,16 @@
         const info = {...ChanduProducts.details(category, name), ...draft[key]};
         if (!info.stock) continue;
         const tr = document.createElement('tr');
+        const photoCell = document.createElement('td');
+        const photos = Array.isArray(info.photos) ? info.photos : (info.photo ? [info.photo] : []);
+        if (photos.length) {
+          const preview = document.createElement('div'); preview.className = 'inventory-photo-preview';
+          photos.slice(0, 4).forEach(photo => {
+            const img = document.createElement('img'); img.src = 'assets/' + photo; img.alt = name + ' photo'; img.loading = 'lazy'; preview.appendChild(img);
+          });
+          photoCell.appendChild(preview);
+        } else photoCell.textContent = '—';
+        tr.appendChild(photoCell);
         [name, info.weight || '—', info.purity || '—', info.stock].forEach(value => { const td=document.createElement('td'); td.textContent=value; tr.appendChild(td); });
         inventoryBody.appendChild(tr);
       }

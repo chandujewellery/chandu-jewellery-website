@@ -3,6 +3,16 @@ document.addEventListener('DOMContentLoaded', () => {
   const toggle = document.querySelector('.lang-toggle');
   if (!toggle) return;
   const words = {
+    'COLLECTION':'కలెక్షన్', 'GIFTS':'బహుమతులు', 'CONTACT US':'మమ్మల్ని సంప్రదించండి', 'ADMIN LOGIN':'అడ్మిన్ లాగిన్',
+    'Wishlist':'విష్‌లిస్ట్', 'Call the store':'దుకాణానికి కాల్ చేయండి', 'WhatsApp enquiry':'WhatsApp విచారణ',
+    'Get directions':'దారి చూడండి', 'Contact us':'మమ్మల్ని సంప్రదించండి', 'TRADITIONAL SILVER · MODERN GRACE':'సాంప్రదాయ వెండి · ఆధునిక అందం',
+    'Your silver gallery':'మీ వెండి గ్యాలరీ', 'See the shine':'మెరుపును చూడండి', 'up close.':'దగ్గరగా.',
+    'Explore by category':'కేటగిరీల వారీగా చూడండి', 'Find your silver style.':'మీ వెండి స్టైల్ ఎంచుకోండి.',
+    'VIEW COLLECTION →':'కలెక్షన్ చూడండి →', 'Chat with us':'మాతో చాట్ చేయండి',
+    'Made for your meaningful moments.':'మీ ముఖ్యమైన క్షణాల కోసం.',
+    'Selected design references from Chandu Jewellery. Call or WhatsApp to confirm availability and current price.':'చందు జ్యువెలరీ ఎంపిక చేసిన డిజైన్లు. లభ్యత మరియు ప్రస్తుత ధర కోసం కాల్ చేయండి లేదా WhatsApp చేయండి.',
+    'Choose a collection to learn more, then call or WhatsApp us for availability.':'మరిన్ని వివరాల కోసం కలెక్షన్ ఎంచుకుని, లభ్యత కోసం కాల్ చేయండి లేదా WhatsApp చేయండి.',
+    'Discover thoughtful silver jewellery and timeless articles for everyday beauty, weddings, baby celebrations and the moments your family remembers.':'రోజువారీ అందం, వివాహాలు, బేబీ వేడుకలు మరియు మీ కుటుంబం గుర్తుంచుకునే సందర్భాల కోసం అందమైన వెండి ఆభరణాలు మరియు వస్తువులను చూడండి.',
     'How is the price calculated?':'ధర ఎలా నిర్ణయిస్తారు?',
     'Price depends on current silver rate, product weight, making charges and design. We confirm the exact details on WhatsApp or at the shop.':'ప్రస్తుత వెండి ధర, బరువు, తయారీ ఛార్జీలు మరియు డిజైన్ ఆధారంగా ధర ఉంటుంది. పూర్తి వివరాలు WhatsAppలో లేదా దుకాణంలో తెలియజేస్తాము.',
     'Do you share weight and purity details?':'బరువు, స్వచ్ఛత వివరాలు అందిస్తారా?',
