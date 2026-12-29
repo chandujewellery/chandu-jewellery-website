@@ -21,6 +21,6 @@
   body:has(.mobile-cta) { padding-bottom: 76px; }
 }
 @media (max-width: 460px) {
-  .hero h1 { font-size: 46px !important; line-height: 1 !important; }
+  .hero h1 { font-size: 44px !important; line-height: 1.12 !important; letter-spacing: -0.2px !important; }
   .collection-photo { height: 150px !important; }
 }
