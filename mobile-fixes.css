@@ -8,7 +8,7 @@
   nav .wish-link, nav .navlinks .wish-link { display: none !important; visibility: hidden !important; }
   nav .mobile-menu-button { position: absolute; right: 92px; top: 20px; white-space: nowrap; margin: 0; z-index: 61; }
   .lang-toggle { top: 16px !important; right: 14px !important; z-index: 62; }
-  .collection-photo, .card img, .product-card img, .premium-gallery-card img { object-fit: contain !important; object-position: center !important; background: #fff4ea; padding: 10px; }
+  .collection-photo, .card img, .product-card img, .premium-gallery-card img { object-fit: contain !important; object-position: center !important; background: #fff4ea; padding: 0; }
   .hero-art { background-size: contain !important; background-repeat: no-repeat !important; background-position: center bottom !important; }
   .hero h1 { font-size: 52px !important; line-height: .98 !important; letter-spacing: -0.4px !important; }
   .care-section .care-grid { grid-template-columns: minmax(0, 1fr); }
@@ -22,5 +22,5 @@
 }
 @media (max-width: 460px) {
   .hero h1 { font-size: 44px !important; line-height: 1.12 !important; letter-spacing: -0.2px !important; }
-  .collection-photo { height: 150px !important; padding: 12px !important; }
+  .collection-photo { height: 165px !important; padding: 0 !important; }
 }
