@@ -1,5 +1,13 @@
 /* Keep small screens and the enquiry assistant usable. */
 @media (max-width: 760px) {
+  nav { min-height: 88px; height: auto !important; padding: 12px 0; gap: 10px; }
+  nav .brand { min-width: 0; max-width: calc(100% - 90px); gap: 8px; }
+  nav .brand strong { font-size: 24px !important; line-height: 1; white-space: nowrap; }
+  nav .brand small { font-size: 8px; letter-spacing: 1.2px; line-height: 1.35; }
+  nav .mark { flex: 0 0 38px; width: 38px; height: 38px; }
+  nav .navlinks .wish-link { display: none !important; }
+  nav .mobile-menu-button { flex: 0 0 auto; white-space: nowrap; margin-right: 82px; }
+  .lang-toggle { top: 16px !important; right: 14px !important; z-index: 60; }
   .care-section .care-grid { grid-template-columns: minmax(0, 1fr); }
   .care-card, .product-controls > * { min-width: 0; }
   .product-controls > input, .product-controls > select { max-width: 100%; }
