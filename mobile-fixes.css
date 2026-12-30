@@ -66,6 +66,25 @@ body:not(:has(.product-controls)) .feature { background: #ead1b9 !important; }
 body:not(:has(.product-controls)) .strip { background: #5a1f2d !important; }
 body:not(:has(.product-controls)) .contact { background: linear-gradient(135deg,#5a1f2d,#35131f) !important; }
 body:not(:has(.product-controls)) footer { background: #35131f !important; }
+
+/* Explicit main-page theme hook so the preview overrides older theme layers. */
+body.light-preview { background: #f3e5d2 !important; color: #3a2020 !important; }
+body.light-preview nav { background: #f7ecdf !important; border-bottom: 1px solid #d9b99d !important; }
+body.light-preview nav .brand strong,
+body.light-preview .section h2,
+body.light-preview .card h3,
+body.light-preview .category h3 { color: #5a1f2d !important; }
+body.light-preview .hero h1 { color: #5a1f2d !important; text-shadow: none !important; }
+body.light-preview .hero p,
+body.light-preview .section-head p,
+body.light-preview .card p { color: #735d58 !important; }
+body.light-preview .card,
+body.light-preview .category,
+body.light-preview .feature-box { background: #fffaf3 !important; border-color: #d9b99d !important; box-shadow: 0 10px 26px #6a3c2a18 !important; }
+body.light-preview .feature { background: #ead1b9 !important; }
+body.light-preview .strip { background: #5a1f2d !important; }
+body.light-preview .contact { background: linear-gradient(135deg,#5a1f2d,#35131f) !important; }
+body.light-preview footer { background: #35131f !important; }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
 .premium-gallery-card { height: 165px !important; aspect-ratio: 4 / 3 !important; }
