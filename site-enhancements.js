@@ -23,6 +23,18 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
     const removeDuplicateProductDetails = () => document.querySelectorAll('.product-hover-details, .product-details-toggle').forEach(el => el.remove());
     removeDuplicateProductDetails();
     new MutationObserver(removeDuplicateProductDetails).observe(document.body, {childList:true, subtree:true});
+    if (location.pathname.endsWith('/index.html') || location.pathname.endsWith('/chandu-jewellery-website/') || location.pathname.endsWith('/chandu-jewellery-website')) {
+      const viewToggle = document.createElement('button');
+      viewToggle.type = 'button'; viewToggle.className = 'view-toggle'; viewToggle.textContent = '📱';
+      viewToggle.title = 'Switch to mobile view'; viewToggle.setAttribute('aria-label', 'Switch to mobile view');
+      viewToggle.onclick = () => {
+        const mobile = document.body.classList.toggle('manual-mobile-view');
+        viewToggle.textContent = mobile ? '🖥️' : '📱';
+        viewToggle.title = mobile ? 'Switch to desktop view' : 'Switch to mobile view';
+        viewToggle.setAttribute('aria-label', viewToggle.title);
+      };
+      document.body.appendChild(viewToggle);
+    }
     const oldAddress = 'Polyester House Area, Veedhi,';
     document.querySelectorAll('.contact-card, .detail').forEach(el => {
       const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let node;
