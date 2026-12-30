@@ -1,6 +1,6 @@
 // Set the store's GA4 Measurement ID after configuring consent requirements.
 window.CHANDU_GA_ID = 'G-23NP0VM28G';
-window.CHANDU_MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=7-2-1%2F1%2C%20Rangireeju%20St%2C%20SKP%20Temple%20Area%2C%20Veedhi%2C%20Santha%20Pet%2C%20Vizianagaram%2C%20Andhra%20Pradesh%20535001';
+window.CHANDU_MAPS_URL = 'https://www.google.com/maps/place/Chandu+Jewellery/@18.1172852,83.4079057,17z/data=!4m6!3m5!1s0x3a3be5b0349fc177:0xace2765cdeaebe1f!8m2!3d18.1170403!4d83.4071335!16s%2Fg%2F11w3h18v3_?entry=ttu';
 window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
 (() => {
   document.addEventListener('DOMContentLoaded', () => {
