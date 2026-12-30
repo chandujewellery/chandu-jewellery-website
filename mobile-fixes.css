@@ -21,6 +21,30 @@
   .premium-gallery-card:has(img[alt="Silver pooja kalash"]) img,
   .premium-gallery-card:has(img[alt="Silver thambulam plate"]) img{height:100%!important;object-fit:contain!important}
 }
+
+/* Light-theme preview: classic ivory, burgundy and gold. */
+body:not(:has(.product-controls)) {
+  background: #f8f3ed !important;
+  color: #241b1a !important;
+}
+body:not(:has(.product-controls)) nav { border-bottom-color: #dfcfc0 !important; }
+body:not(:has(.product-controls)) nav .brand strong,
+body:not(:has(.product-controls)) .section h2,
+body:not(:has(.product-controls)) .card h3,
+body:not(:has(.product-controls)) .category h3 { color: #4a1f2b !important; }
+body:not(:has(.product-controls)) nav .brand small { color: #8d6b55 !important; }
+body:not(:has(.product-controls)) .navlinks { color: #6f625d !important; }
+body:not(:has(.product-controls)) .hero h1 { color: #4a1f2b !important; text-shadow: none !important; }
+body:not(:has(.product-controls)) .hero p,
+body:not(:has(.product-controls)) .section-head p,
+body:not(:has(.product-controls)) .card p { color: #756963 !important; }
+body:not(:has(.product-controls)) .card,
+body:not(:has(.product-controls)) .category { background: #fffdf9 !important; border-color: #e3d3c5 !important; box-shadow: 0 8px 24px #6a3c2a12 !important; }
+body:not(:has(.product-controls)) .feature { background: #efe2d7 !important; }
+body:not(:has(.product-controls)) .feature-box { background: #fffdf9 !important; border-color: #e3d3c5 !important; }
+body:not(:has(.product-controls)) .strip { background: #4a1f2b !important; }
+body:not(:has(.product-controls)) .contact { background: #4a1f2b !important; }
+body:not(:has(.product-controls)) footer { background: #2d151e !important; }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
 .premium-gallery-card { height: 165px !important; aspect-ratio: 4 / 3 !important; }
