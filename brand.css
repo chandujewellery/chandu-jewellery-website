@@ -12,10 +12,11 @@
   overflow: hidden;
   border: 1px solid #d8a66f;
   border-radius: 50%;
-  background: linear-gradient(145deg, #302044, #171116);
+  background: linear-gradient(145deg, #302044, #171116) url('assets/favicon-cj.png') center / 100% 100% no-repeat;
 }
 /* Frame the monogram beside the written shop name. */
 .cj-emblem img {
+  display: none;
   position: absolute;
   width: 122%;
   height: auto;
