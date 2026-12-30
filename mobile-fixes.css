@@ -38,7 +38,7 @@
   body:has(.product-controls) .lang-toggle { top: 18px !important; right: 12px !important; }
 }
 @media (max-width: 760px) {
-  nav .cj-emblem { width: 52px; height: 52px; border-color: #f6d4a1; box-shadow: 0 0 0 3px #d8a66f33, 0 6px 16px #0008; }
+  nav .cj-emblem { width: 58px; height: 58px; border-color: #f6d4a1; box-shadow: 0 0 0 3px #d8a66f33, 0 6px 16px #0008; }
   .premium-gallery { display: grid !important; grid-template-columns: 1fr !important; gap: 18px !important; column-count: initial !important; }
   .premium-gallery-card { display: block !important; width: 100% !important; height: 220px !important; margin: 0 !important; break-inside: auto !important; }
   nav { position: relative; min-height: 88px; height: auto !important; padding: 12px 190px 12px 0; gap: 8px; }

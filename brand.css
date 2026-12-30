@@ -7,7 +7,7 @@
   position: relative;
   flex: none;
   display: inline-block;
-  width: clamp(38px, 4vw, 52px);
+  width: clamp(52px, 5vw, 64px);
   aspect-ratio: 1;
   overflow: hidden;
   border: 1px solid #d8a66f;
