@@ -1,6 +1,5 @@
 /* Keep small screens and the enquiry assistant usable. */
 .inventory-photo-preview{display:flex;gap:5px;align-items:center}
-.view-toggle{position:fixed;right:22px;bottom:78px;z-index:70;width:42px;height:42px;border:1px solid #d8a66f;border-radius:50%;background:#171116eF;color:#f6d4a1;font-size:19px;box-shadow:0 6px 18px #0005;cursor:pointer}
 .manual-mobile-view{width:390px;max-width:100%;margin:0 auto;overflow-x:hidden;box-shadow:0 0 0 1px #d8a66f55}
 .manual-mobile-view .wrap{padding-left:18px;padding-right:18px}
 .manual-mobile-view nav{padding-right:92px}
