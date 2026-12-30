@@ -12,11 +12,11 @@
   overflow: hidden;
   border: 1px solid #d8a66f;
   border-radius: 50%;
-  background: linear-gradient(145deg, #302044, #171116) url('/chandu-jewellery-website/assets/favicon-cj.png') center / 100% 100% no-repeat;
+  background: #211a32 url('/chandu-jewellery-website/assets/favicon-cj.png?v=3') center / 100% 100% no-repeat !important;
 }
 /* Frame the monogram beside the written shop name. */
 .cj-emblem img {
-  display: block;
+  display: none !important;
   position: absolute;
   width: 122%;
   height: auto;
