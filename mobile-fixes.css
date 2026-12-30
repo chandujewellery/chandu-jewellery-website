@@ -34,7 +34,7 @@
   body:has(.product-controls) header .brand { min-width: 0; max-width: 150px; font-size: 18px; line-height: 1.05; }
   body:has(.product-controls) header .brand strong { display: block; max-width: 125px; font-size: 20px !important; line-height: .82; white-space: normal; letter-spacing: 0; }
   body:has(.product-controls) header .brand small { font-size: 7px; letter-spacing: 1px; white-space: nowrap; }
-  body:has(.product-controls) header .back { position: absolute; right: 82px !important; top: 22px !important; width: 70px !important; max-width: 70px !important; padding: 7px 6px !important; line-height: 1.1; font-size: 10px; text-align: center; }
+  body:has(.product-controls) header .back { position: absolute; left: 180px !important; right: auto !important; top: 22px !important; width: 70px !important; max-width: 70px !important; padding: 7px 6px !important; line-height: 1.1; font-size: 10px; text-align: center; }
   body:has(.product-controls) .lang-toggle { top: 18px !important; right: 8px !important; width: auto !important; }
 }
 @media (max-width: 760px) {
