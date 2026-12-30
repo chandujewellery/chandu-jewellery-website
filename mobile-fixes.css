@@ -71,6 +71,9 @@
   nav .navlinks { align-items: center !important; gap: 20px !important; padding-right: 8px !important; }
   nav .wish-link { margin: 0 0 0 6px !important; white-space: nowrap !important; }
   .lang-toggle { top: 20px !important; right: 24px !important; z-index: 80 !important; }
+  body:has(.product-controls) header.wrap { position: relative !important; padding-right: 170px !important; }
+  body:has(.product-controls) header .back { margin-right: 105px !important; white-space: nowrap !important; }
+  body:has(.product-controls) .lang-toggle { top: 20px !important; right: 24px !important; }
 }
 @media (max-width: 460px) {
   .hero h1 { font-size: 44px !important; line-height: 1.12 !important; letter-spacing: -0.2px !important; }
