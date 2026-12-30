@@ -134,4 +134,4 @@ Ee list lo unna items future website updates kosam note chesam. Original photos 
 ## Current reference
 
 - Latest website commit at time of note: `dcafca3` (`final2: finish jewellery site upgrades`).
-- Published website: https://sekharnewhub1.github.io/chandu-jewellery-website/
+- Published website: https://chandujewellery.github.io/chandu-jewellery-website/

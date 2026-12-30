@@ -2,7 +2,7 @@
   const $ = s => document.querySelector(s);
   // GitHub validates the token and repository permissions on every publish.
   // Keep the credential in memory only, and send it only to api.github.com.
-  const api='https://api.github.com/repos/sekharnewhub1/chandu-jewellery-website';
+  const api='https://api.github.com/repos/chandujewellery/chandu-jewellery-website';
   let token='';
   const auth=document.createElement('section');
   auth.innerHTML='<h2>Admin Login</h2><p>Use a GitHub fine-grained token with Contents read and write access to this repository.</p><form id="admin-login"><label>GitHub token<input id="admin-token" type="password" autocomplete="off" required></label><button>Sign in</button></form><button id="admin-logout" hidden>Sign out</button><p id="auth-status" role="status"></p><a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">Create fine-grained token</a>';
