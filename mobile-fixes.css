@@ -228,6 +228,11 @@ body.light-preview .pricing-info { color: #5a3038 !important; }
 body.light-preview .price-selector select { background: #fff !important; color: #33292a !important; border-color: #dcb9ae !important; }
 body.light-preview .related-products { background: #fff !important; color: #33292a !important; border-color: #ead8d2 !important; }
 body.light-preview .related-products h3 { color: #5a3038 !important; }
+body.light-preview .product .select,
+body.light-preview .product label.select { background: transparent !important; color: #5a3038 !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; width: auto !important; }
+body.light-preview .product .select input { width: 17px !important; height: 17px !important; accent-color: #b47768 !important; }
+body.light-preview .recently-viewed,
+body.light-preview #recently-viewed { background: #fff !important; color: #33292a !important; border-color: #ead8d2 !important; }
 
 /* Theme 3 preview: pearl white and rose gold. */
 body.light-preview { background: #fcfaf8 !important; color: #33292a !important; }
