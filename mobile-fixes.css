@@ -176,6 +176,32 @@ body.light-preview .contact { background: linear-gradient(135deg,#f0d9d2,#ead0c8
 body.light-preview .contact h2, body.light-preview .contact p { color: #5a3038 !important; }
 body.light-preview footer { background: #5a3038 !important; }
 
+/* Apply the same palette to the lower homepage sections. */
+body.light-preview #new-arrivals,
+body.light-preview #offers,
+body.light-preview #reviews,
+body.light-preview #faq,
+body.light-preview #enquiry,
+body.light-preview .new-arrivals,
+body.light-preview .enquiry { background: #fcfaf8 !important; color: #33292a !important; }
+body.light-preview #new-arrivals h2,
+body.light-preview #offers h2,
+body.light-preview #reviews h2,
+body.light-preview #faq h2,
+body.light-preview #enquiry h2,
+body.light-preview .new-arrivals h2 { color: #5a3038 !important; }
+body.light-preview .new-card,
+body.light-preview .review-card,
+body.light-preview .faq-item,
+body.light-preview .enquiry-card,
+body.light-preview .enquiry-form { background: #fff !important; border-color: #ead8d2 !important; color: #4b3b3d !important; box-shadow: 0 10px 26px #8f554422 !important; }
+body.light-preview .new-card h3,
+body.light-preview .review-card h3,
+body.light-preview .faq-item summary { color: #5a3038 !important; }
+body.light-preview .new-card p,
+body.light-preview .review-card p,
+body.light-preview .enquiry-card p { color: #756a68 !important; }
+
 /* Selected theme preview: rich champagne, burgundy and gold. */
 body.light-preview { background: #f1dfc8 !important; color: #332021 !important; }
 body.light-preview nav { background: #f8ead9 !important; border-bottom-color: #c89b78 !important; }
