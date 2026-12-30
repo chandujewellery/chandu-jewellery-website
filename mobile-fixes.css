@@ -51,8 +51,8 @@
   nav .wish-link, nav .navlinks .wish-link { display: none !important; visibility: hidden !important; }
   nav .mobile-menu-button { position: absolute; right: 92px; top: 20px; white-space: nowrap; margin: 0; z-index: 61; }
   .lang-toggle { top: 16px !important; right: 14px !important; z-index: 62; }
-  .collection-photo, .card img, .product-card img, .premium-gallery-card img { object-fit: contain !important; object-position: center !important; background: transparent; padding: 0; }
-  img[src*="anklet"], img[src*="anklets"] { object-fit: contain !important; object-position: center !important; background: transparent !important; }
+  .collection-photo, .card img, .product-card img, .premium-gallery-card img { object-fit: cover !important; object-position: center !important; background: transparent; padding: 0; }
+  img[src*="anklet"], img[src*="anklets"] { object-fit: cover !important; object-position: center !important; background: transparent !important; }
   .hero-art { background-size: contain !important; background-repeat: no-repeat !important; background-position: center bottom !important; }
   .hero h1 { font-size: 52px !important; line-height: .98 !important; letter-spacing: -0.4px !important; }
   .care-section .care-grid { grid-template-columns: minmax(0, 1fr); }
@@ -74,6 +74,7 @@
   body:has(.product-controls) header.wrap { position: relative !important; padding-right: 170px !important; }
   body:has(.product-controls) header .back { margin-right: 105px !important; white-space: nowrap !important; }
   body:has(.product-controls) .lang-toggle { top: 20px !important; right: 24px !important; }
+  .premium-gallery-card img { object-fit: cover !important; object-position: center !important; }
 }
 @media (max-width: 460px) {
   .hero h1 { font-size: 44px !important; line-height: 1.12 !important; letter-spacing: -0.2px !important; }
