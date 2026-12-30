@@ -16,7 +16,7 @@
 }
 /* Frame the monogram beside the written shop name. */
 .cj-emblem img {
-  display: none;
+  display: block;
   position: absolute;
   width: 122%;
   height: auto;

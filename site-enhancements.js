@@ -24,6 +24,9 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
     removeDuplicateProductDetails();
     new MutationObserver(removeDuplicateProductDetails).observe(document.body, {childList:true, subtree:true});
     if (location.pathname.endsWith('/index.html') || location.pathname.endsWith('/chandu-jewellery-website/') || location.pathname.endsWith('/chandu-jewellery-website')) {
+      const hero = document.querySelector('.hero-art');
+      if (hero) { hero.style.backgroundImage = "url('assets/bracelets/Bracelet_7.44g-2.png?v=hero-final')"; hero.style.backgroundSize = 'cover'; hero.style.backgroundPosition = 'center'; }
+      document.querySelectorAll('.cj-emblem img').forEach(img => { img.src = 'assets/favicon-cj.png?v=logo-final'; img.style.display = 'block'; img.style.width = '100%'; img.style.left = '0'; img.style.top = '0'; });
       const viewToggle = document.createElement('button');
       viewToggle.type = 'button'; viewToggle.className = 'view-toggle'; viewToggle.textContent = '📱';
       viewToggle.title = 'Switch to mobile view'; viewToggle.setAttribute('aria-label', 'Switch to mobile view');
