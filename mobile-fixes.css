@@ -45,6 +45,27 @@ body:not(:has(.product-controls)) .feature-box { background: #fffdf9 !important;
 body:not(:has(.product-controls)) .strip { background: #4a1f2b !important; }
 body:not(:has(.product-controls)) .contact { background: #4a1f2b !important; }
 body:not(:has(.product-controls)) footer { background: #2d151e !important; }
+
+/* Theme 2 preview: soft champagne with deep burgundy accents. */
+body:not(:has(.product-controls)) {
+  background: #f3e5d2 !important;
+}
+body:not(:has(.product-controls)) nav { background: #f7ecdf !important; border-bottom-color: #d9b99d !important; }
+body:not(:has(.product-controls)) nav .brand strong,
+body:not(:has(.product-controls)) .section h2,
+body:not(:has(.product-controls)) .card h3,
+body:not(:has(.product-controls)) .category h3 { color: #5a1f2d !important; }
+body:not(:has(.product-controls)) .hero h1 { color: #5a1f2d !important; }
+body:not(:has(.product-controls)) .hero h1 em,
+body:not(:has(.product-controls)) .eyebrow,
+body:not(:has(.product-controls)) .icon { color: #a66b3f !important; }
+body:not(:has(.product-controls)) .card,
+body:not(:has(.product-controls)) .category,
+body:not(:has(.product-controls)) .feature-box { background: #fffaf3 !important; border-color: #d9b99d !important; }
+body:not(:has(.product-controls)) .feature { background: #ead1b9 !important; }
+body:not(:has(.product-controls)) .strip { background: #5a1f2d !important; }
+body:not(:has(.product-controls)) .contact { background: linear-gradient(135deg,#5a1f2d,#35131f) !important; }
+body:not(:has(.product-controls)) footer { background: #35131f !important; }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
 .premium-gallery-card { height: 165px !important; aspect-ratio: 4 / 3 !important; }
