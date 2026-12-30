@@ -64,6 +64,14 @@
   body:has(.mobile-cta) .chatbot-panel { bottom: 144px; max-height: calc(100dvh - 156px); }
   body:has(.mobile-cta) { padding-bottom: 76px; }
 }
+
+/* Desktop header: reserve a clean column for wishlist and language controls. */
+@media (min-width: 761px) {
+  nav { position: relative !important; padding-right: 150px !important; }
+  nav .navlinks { align-items: center !important; gap: 20px !important; padding-right: 8px !important; }
+  nav .wish-link { margin: 0 0 0 6px !important; white-space: nowrap !important; }
+  .lang-toggle { top: 20px !important; right: 24px !important; z-index: 80 !important; }
+}
 @media (max-width: 460px) {
   .hero h1 { font-size: 44px !important; line-height: 1.12 !important; letter-spacing: -0.2px !important; }
   .collection-photo { height: auto !important; aspect-ratio: auto !important; padding: 0 !important; }
