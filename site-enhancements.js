@@ -20,6 +20,9 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
       }
     }
     if (window.CHANDU_MAPS_URL) document.querySelectorAll('a[href*="google.com/maps"]').forEach(a => { a.href = window.CHANDU_MAPS_URL; });
+    const removeDuplicateProductDetails = () => document.querySelectorAll('.product-hover-details, .product-details-toggle').forEach(el => el.remove());
+    removeDuplicateProductDetails();
+    new MutationObserver(removeDuplicateProductDetails).observe(document.body, {childList:true, subtree:true});
     const oldAddress = 'Polyester House Area, Veedhi,';
     document.querySelectorAll('.contact-card, .detail').forEach(el => {
       const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let node;
