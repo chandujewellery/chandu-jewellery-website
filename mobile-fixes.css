@@ -67,14 +67,14 @@ body:not(:has(.product-controls)) .strip { background: #5a1f2d !important; }
 body:not(:has(.product-controls)) .contact { background: linear-gradient(135deg,#5a1f2d,#35131f) !important; }
 body:not(:has(.product-controls)) footer { background: #35131f !important; }
 
-/* Final premium preview: rich champagne, burgundy and gold. */
-body.light-preview { background: #f1dfc8 !important; color: #332021 !important; }
-body.light-preview nav { background: #f8ead9 !important; border-bottom: 1px solid #c89b78 !important; }
+/* Theme preview: royal emerald, champagne and gold. */
+body.light-preview { background: #f3e7d4 !important; color: #24332d !important; }
+body.light-preview nav { background: #fbf2e5 !important; border-bottom: 1px solid #c9a66e !important; }
 body.light-preview nav .brand strong,
   body.light-preview .section h2,
   body.light-preview .card h3,
-  body.light-preview .category h3 { color: #5b1d2a !important; }
-body.light-preview .hero h1 { color: #5b1d2a !important; text-shadow: 0 5px 18px #6d273022 !important; }
+  body.light-preview .category h3 { color: #174b3a !important; }
+body.light-preview .hero h1 { color: #174b3a !important; text-shadow: 0 5px 18px #174b3a22 !important; }
 body.light-preview .hero h1 em,
 body.light-preview .eyebrow,
 body.light-preview .icon { color: #a86d35 !important; }
@@ -83,13 +83,13 @@ body.light-preview .section-head p,
 body.light-preview .card p { color: #756a68 !important; }
 body.light-preview .card,
 body.light-preview .category,
-body.light-preview .feature-box { background: #fffaf3 !important; border-color: #d2aa88 !important; box-shadow: 0 12px 30px #6a30251c !important; }
-body.light-preview .feature { background: #e5c3a5 !important; }
-body.light-preview .strip { background: #5b1d2a !important; }
-body.light-preview .contact { background: linear-gradient(135deg,#5b1d2a,#32131d) !important; color: #fff4e7 !important; }
+body.light-preview .feature-box { background: #fffdf8 !important; border-color: #d7bd8b !important; box-shadow: 0 12px 30px #174b3a1c !important; }
+body.light-preview .feature { background: #e5d2ad !important; }
+body.light-preview .strip { background: #174b3a !important; }
+body.light-preview .contact { background: linear-gradient(135deg,#174b3a,#0b2d25) !important; color: #fff8eb !important; }
 body.light-preview .contact h2,
 body.light-preview .contact p { color: #fff4e7 !important; }
-body.light-preview footer { background: #32131d !important; }
+body.light-preview footer { background: #0b2d25 !important; }
 .premium-gallery-card { height: auto !important; min-height: 0; aspect-ratio: auto !important; }
 .premium-gallery-card img { width: 100% !important; height: auto !important; object-fit: contain !important; object-position: center !important; background: transparent; }
 .premium-gallery-card { height: 165px !important; aspect-ratio: 4 / 3 !important; }
