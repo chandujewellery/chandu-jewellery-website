@@ -163,6 +163,43 @@ body.light-preview footer { background: #0b2d25 !important; }
   body:has(.mobile-cta) { padding-bottom: 76px; }
 }
 
+/* Final site-wide Pearl White + Rose Gold pass.  These sections are injected
+   by scripts after the main layout, so they need explicit palette rules. */
+body.light-preview .extra-section,
+body.light-preview .extra-section.alt,
+body.light-preview .premium-trust,
+body.light-preview .care-section {
+  background: #fcfaf8 !important;
+  color: #33292a !important;
+}
+body.light-preview .extra-card,
+body.light-preview .review-card,
+body.light-preview .trust-item,
+body.light-preview .care-card,
+body.light-preview .enquiry-guide {
+  background: #fff !important;
+  border-color: #ead8d2 !important;
+  color: #4b3b3d !important;
+  box-shadow: 0 10px 26px #8f554422 !important;
+}
+body.light-preview .extra-card h3,
+body.light-preview .care-card h3,
+body.light-preview .enquiry-guide h3 { color: #5a3038 !important; }
+body.light-preview .extra-card p,
+body.light-preview .care-card p,
+body.light-preview .care-card li,
+body.light-preview .enquiry-guide p,
+body.light-preview .enquiry-guide ol,
+body.light-preview .review-card p { color: #756a68 !important; }
+body.light-preview .trust-item b,
+body.light-preview .care-card .eyebrow,
+body.light-preview .enquiry-guide .eyebrow { color: #b47768 !important; }
+body.light-preview .enquiry-form input,
+body.light-preview .enquiry-form select,
+body.light-preview .enquiry-form textarea { background: #fff !important; color: #33292a !important; border-color: #dcb9ae !important; }
+body.light-preview .mobile-cta { background: #fffdfc !important; border-color: #dcb9ae !important; box-shadow: 0 10px 30px #8f554433 !important; }
+body.light-preview .chatbot-panel { background: #fff !important; color: #33292a !important; border-color: #dcb9ae !important; }
+
 /* Theme 3 preview: pearl white and rose gold. */
 body.light-preview { background: #fcfaf8 !important; color: #33292a !important; }
 body.light-preview nav { background: #fffdfc !important; border-bottom-color: #e7c9bd !important; }
