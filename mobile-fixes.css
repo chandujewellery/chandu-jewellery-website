@@ -71,10 +71,11 @@
 
 /* Final mobile header guard: keep the brand clear of Menu and language controls. */
 @media (max-width: 760px) {
-  nav { padding-right: 170px !important; }
+  nav { display: block !important; position: relative !important; min-height: 78px !important; padding: 9px 0 !important; }
   nav .cj-emblem { width: 46px !important; height: 46px !important; }
-  nav .brand { width: calc(100% - 170px) !important; max-width: calc(100% - 170px) !important; gap: 6px !important; }
+  nav .brand { position: absolute !important; left: 0 !important; top: 9px !important; width: calc(100% - 170px) !important; max-width: calc(100% - 170px) !important; gap: 6px !important; }
   nav .brand strong { font-size: 17px !important; letter-spacing: 0 !important; }
   nav .brand small { font-size: 6px !important; letter-spacing: .65px !important; }
   nav .mobile-menu-button { right: 86px !important; top: 14px !important; }
+  nav .lang-toggle { position: absolute !important; right: 0 !important; top: 14px !important; }
 }
