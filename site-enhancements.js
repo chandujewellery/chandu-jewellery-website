@@ -26,17 +26,6 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
     if (location.pathname.endsWith('/index.html') || location.pathname.endsWith('/chandu-jewellery-website/') || location.pathname.endsWith('/chandu-jewellery-website')) {
       const hero = document.querySelector('.hero-art');
       if (hero) { hero.style.backgroundImage = "url('assets/bracelets/Bracelet_7.44g-2.png?v=hero-final')"; hero.style.backgroundSize = 'cover'; hero.style.backgroundPosition = 'center'; }
-      // Keep the full CJ Jewelry mark from the header markup; do not replace it with the compact favicon.
-      const viewToggle = document.createElement('button');
-      viewToggle.type = 'button'; viewToggle.className = 'view-toggle'; viewToggle.textContent = '📱';
-      viewToggle.title = 'Switch to mobile view'; viewToggle.setAttribute('aria-label', 'Switch to mobile view');
-      viewToggle.onclick = () => {
-        const mobile = document.body.classList.toggle('manual-mobile-view');
-        viewToggle.textContent = mobile ? '🖥️' : '📱';
-        viewToggle.title = mobile ? 'Switch to desktop view' : 'Switch to mobile view';
-        viewToggle.setAttribute('aria-label', viewToggle.title);
-      };
-      document.body.appendChild(viewToggle);
     }
     const oldAddress = 'Polyester House Area, Veedhi,';
     document.querySelectorAll('.contact-card, .detail').forEach(el => {
