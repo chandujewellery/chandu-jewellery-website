@@ -176,6 +176,20 @@ body.light-preview .contact { background: linear-gradient(135deg,#f0d9d2,#ead0c8
 body.light-preview .contact h2, body.light-preview .contact p { color: #5a3038 !important; }
 body.light-preview footer { background: #5a3038 !important; }
 
+/* Selected theme preview: rich champagne, burgundy and gold. */
+body.light-preview { background: #f1dfc8 !important; color: #332021 !important; }
+body.light-preview nav { background: #f8ead9 !important; border-bottom-color: #c89b78 !important; }
+body.light-preview nav .brand strong, body.light-preview .section h2, body.light-preview .card h3, body.light-preview .category h3 { color: #5b1d2a !important; }
+body.light-preview .hero h1 { color: #5b1d2a !important; text-shadow: 0 5px 18px #6d273022 !important; }
+body.light-preview .hero h1 em, body.light-preview .eyebrow, body.light-preview .icon { color: #a86d35 !important; }
+body.light-preview .hero p, body.light-preview .section-head p, body.light-preview .card p { color: #735d58 !important; }
+body.light-preview .card, body.light-preview .category, body.light-preview .feature-box { background: #fffaf3 !important; border-color: #d2aa88 !important; box-shadow: 0 12px 30px #6a30251c !important; }
+body.light-preview .feature { background: #e5c3a5 !important; }
+body.light-preview .strip { background: #5b1d2a !important; }
+body.light-preview .contact { background: linear-gradient(135deg,#5b1d2a,#32131d) !important; }
+body.light-preview .contact h2, body.light-preview .contact p { color: #fff4e7 !important; }
+body.light-preview footer { background: #32131d !important; }
+
 /* Desktop header: reserve a clean column for wishlist and language controls. */
 @media (min-width: 761px) {
   nav { position: relative !important; padding-right: 150px !important; }
