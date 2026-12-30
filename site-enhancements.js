@@ -1,6 +1,6 @@
 // Set the store's GA4 Measurement ID after configuring consent requirements.
 window.CHANDU_GA_ID = 'G-23NP0VM28G';
-window.CHANDU_MAPS_URL = ''; // Paste the verified Google Maps share link.
+window.CHANDU_MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=7-2-1%2F1%2C%20Rangireeju%20St%2C%20SKP%20Temple%20Area%2C%20Veedhi%2C%20Santha%20Pet%2C%20Vizianagaram%2C%20Andhra%20Pradesh%20535001';
 window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
 (() => {
   document.addEventListener('DOMContentLoaded', () => {
@@ -20,6 +20,11 @@ window.CHANDU_REVIEWS_URL = ''; // Paste the shop's Google review link.
       }
     }
     if (window.CHANDU_MAPS_URL) document.querySelectorAll('a[href*="google.com/maps"]').forEach(a => { a.href = window.CHANDU_MAPS_URL; });
+    const oldAddress = 'Polyester House Area, Veedhi,';
+    document.querySelectorAll('.contact-card, .detail').forEach(el => {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); let node;
+      while ((node = walker.nextNode())) if (node.nodeValue.includes(oldAddress)) node.nodeValue = node.nodeValue.replace(oldAddress, 'SKP Temple Area, Veedhi, Santha Pet,');
+    });
     if (window.CHANDU_REVIEWS_URL) document.querySelectorAll('#reviews a').forEach(a => { a.href = window.CHANDU_REVIEWS_URL; });
     const category = new URLSearchParams(location.search).get('category') || 'chains';
     document.querySelectorAll('#grid .product').forEach(card => {
