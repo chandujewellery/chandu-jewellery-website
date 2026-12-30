@@ -199,6 +199,26 @@ body.light-preview .enquiry-form textarea { background: #fff !important; color: 
 body.light-preview .mobile-cta { background: #fffdfc !important; border-color: #dcb9ae !important; box-shadow: 0 10px 30px #8f554433 !important; }
 body.light-preview .chatbot-panel { background: #fff !important; color: #33292a !important; border-color: #dcb9ae !important; }
 
+/* Keep catalogue and product-detail pages on the same light theme. */
+body.light-preview .product,
+body.light-preview .product .body,
+body.light-preview .product-card,
+body.light-preview .detail,
+body.light-preview #missing,
+body.light-preview .price-box,
+body.light-preview .product-summary { background: #fff !important; color: #33292a !important; border-color: #ead8d2 !important; }
+body.light-preview .product h2,
+body.light-preview .product h3,
+body.light-preview .detail h1 { color: #5a3038 !important; }
+body.light-preview .product p,
+body.light-preview .detail p,
+body.light-preview .detail li { color: #756a68 !important; }
+body.light-preview .product .select,
+body.light-preview .product-details-link,
+body.light-preview .action { background: #d6a36f !important; color: #332021 !important; border-color: #b47768 !important; }
+body.light-preview.product-page,
+body.light-preview footer { background: #fcfaf8 !important; color: #756a68 !important; }
+
 /* Theme 3 preview: pearl white and rose gold. */
 body.light-preview { background: #fcfaf8 !important; color: #33292a !important; }
 body.light-preview nav { background: #fffdfc !important; border-bottom-color: #e7c9bd !important; }
