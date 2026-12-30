@@ -77,8 +77,8 @@
   nav > .brand { display: flex !important; align-items: center !important; flex: none !important; z-index: 20 !important; overflow: visible !important; }
   nav > .brand > span:last-child { display: block !important; flex: 1 1 auto !important; width: auto !important; min-width: 0 !important; visibility: visible !important; opacity: 1 !important; }
   nav > .brand > span:last-child strong { display: block !important; visibility: visible !important; }
-  nav .brand strong { font-size: 17px !important; letter-spacing: 0 !important; }
-  nav .brand small { font-size: 6px !important; letter-spacing: .65px !important; }
+  nav .brand strong { display: block !important; font-size: 20px !important; line-height: 1.05 !important; letter-spacing: 0 !important; white-space: nowrap !important; }
+  nav .brand small { display: block !important; margin-top: 3px !important; font-size: 7px !important; line-height: 1.15 !important; letter-spacing: .7px !important; white-space: nowrap !important; }
   nav .mobile-menu-button { right: 86px !important; top: 14px !important; }
   nav .lang-toggle { position: absolute !important; right: 0 !important; top: 14px !important; }
 }
