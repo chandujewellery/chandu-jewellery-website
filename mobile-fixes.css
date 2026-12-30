@@ -163,6 +163,19 @@ body.light-preview footer { background: #0b2d25 !important; }
   body:has(.mobile-cta) { padding-bottom: 76px; }
 }
 
+/* Theme 3 preview: pearl white and rose gold. */
+body.light-preview { background: #fcfaf8 !important; color: #33292a !important; }
+body.light-preview nav { background: #fffdfc !important; border-bottom-color: #e7c9bd !important; }
+body.light-preview nav .brand strong, body.light-preview .section h2, body.light-preview .card h3, body.light-preview .category h3 { color: #5a3038 !important; }
+body.light-preview .hero h1 { color: #5a3038 !important; text-shadow: 0 5px 18px #8f554422 !important; }
+body.light-preview .hero h1 em, body.light-preview .eyebrow, body.light-preview .icon { color: #b47768 !important; }
+body.light-preview .card, body.light-preview .category, body.light-preview .feature-box { background: #fff !important; border-color: #ead8d2 !important; box-shadow: 0 12px 30px #8f554422 !important; }
+body.light-preview .feature { background: #f4e8e4 !important; }
+body.light-preview .strip { background: #b47768 !important; }
+body.light-preview .contact { background: linear-gradient(135deg,#f0d9d2,#ead0c8) !important; }
+body.light-preview .contact h2, body.light-preview .contact p { color: #5a3038 !important; }
+body.light-preview footer { background: #5a3038 !important; }
+
 /* Desktop header: reserve a clean column for wishlist and language controls. */
 @media (min-width: 761px) {
   nav { position: relative !important; padding-right: 150px !important; }
