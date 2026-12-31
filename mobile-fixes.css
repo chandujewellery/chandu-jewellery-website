@@ -280,6 +280,23 @@ body.light-preview .brand small { color: #b47768 !important; }
 body.light-preview .back,
 body.light-preview .action { color: #8f554c !important; }
 body.light-preview .faq details { border-bottom-color: #ead8d2 !important; }
+body.light-preview .collection-button,
+body.light-preview .view-collection,
+body.light-preview .btn,
+body.light-preview .contact-card a,
+body.light-preview .contact a[href*="maps"],
+body.light-preview a.open-maps,
+body.light-preview .map { background: #d6a36f !important; color: #332021 !important; border-color: #b47768 !important; opacity: 1 !important; }
+body.light-preview .collection-button:hover,
+body.light-preview .btn:hover,
+body.light-preview .contact-card a:hover { background: #b47768 !important; color: #fff !important; }
+body.light-preview .category p,
+body.light-preview .card p,
+body.light-preview .feature-box p,
+body.light-preview .contact-card p,
+body.light-preview .contact-card address,
+body.light-preview .faq summary { color: #5f4a4b !important; opacity: 1 !important; }
+body.light-preview .faq details[open] p { color: #756a68 !important; }
 
 /* Theme 3 preview: pearl white and rose gold. */
 body.light-preview { background: #fcfaf8 !important; color: #33292a !important; }
