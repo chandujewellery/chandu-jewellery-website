@@ -297,6 +297,10 @@ body.light-preview .contact-card p,
 body.light-preview .contact-card address,
 body.light-preview .faq summary { color: #5f4a4b !important; opacity: 1 !important; }
 body.light-preview .faq details[open] p { color: #756a68 !important; }
+body.light-preview .photo-thumbs button,
+body.light-preview .photo-thumbs button:focus,
+body.light-preview .photo-thumbs button:focus-visible { border: 1px solid #dcb9ae !important; outline: none !important; box-shadow: 0 2px 8px #8f55441c !important; background: #fff !important; }
+body.light-preview .photo-thumbs button:hover { border-color: #b47768 !important; transform: translateY(-1px); }
 
 @media (max-width: 760px) {
   body.light-preview .collection-button,
