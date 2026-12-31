@@ -301,6 +301,11 @@ body.light-preview .photo-thumbs button,
 body.light-preview .photo-thumbs button:focus,
 body.light-preview .photo-thumbs button:focus-visible { border: 1px solid #dcb9ae !important; outline: none !important; box-shadow: 0 2px 8px #8f55441c !important; background: #fff !important; }
 body.light-preview .photo-thumbs button:hover { border-color: #b47768 !important; transform: translateY(-1px); }
+body.light-preview footer.site-footer,
+body.light-preview footer { background: #5a3038 !important; color: #fff1e7 !important; opacity: 1 !important; }
+body.light-preview footer.site-footer *,
+body.light-preview footer * { color: #fff1e7 !important; opacity: 1 !important; }
+body.light-preview footer a { color: #f1c79f !important; }
 
 @media (max-width: 760px) {
   body.light-preview .collection-button,
