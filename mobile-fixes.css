@@ -258,6 +258,28 @@ body.light-preview .chatbot-panel,
 body.light-preview .chatbot-head,
 body.light-preview .chatbot-msg,
 body.light-preview .chatbot-product-list { background: #fff !important; color: #33292a !important; border-color: #ead8d2 !important; }
+body.light-preview h1,
+body.light-preview h2,
+body.light-preview h3,
+body.light-preview h4,
+body.light-preview .brand,
+body.light-preview .brand strong,
+body.light-preview nav a,
+body.light-preview .navlinks a,
+body.light-preview .faq summary,
+body.light-preview details summary,
+body.light-preview .contact-card,
+body.light-preview .contact-card * { color: #5a3038 !important; }
+body.light-preview p,
+body.light-preview li,
+body.light-preview .hero p,
+body.light-preview .section-head p,
+body.light-preview .contact-card p,
+body.light-preview .contact-card address { color: #756a68 !important; }
+body.light-preview .brand small { color: #b47768 !important; }
+body.light-preview .back,
+body.light-preview .action { color: #8f554c !important; }
+body.light-preview .faq details { border-bottom-color: #ead8d2 !important; }
 
 /* Theme 3 preview: pearl white and rose gold. */
 body.light-preview { background: #fcfaf8 !important; color: #33292a !important; }
