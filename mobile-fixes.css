@@ -306,6 +306,10 @@ body.light-preview footer { background: #5a3038 !important; color: #fff1e7 !impo
 body.light-preview footer.site-footer *,
 body.light-preview footer * { color: #fff1e7 !important; opacity: 1 !important; }
 body.light-preview footer a { color: #f1c79f !important; }
+body.light-preview .back,
+body.light-preview a.back { background: #d6a36f !important; color: #332021 !important; border-color: #b47768 !important; box-shadow: 0 6px 16px #8f554422 !important; }
+body.light-preview .back:hover,
+body.light-preview a.back:hover { background: #b47768 !important; color: #fff !important; }
 
 @media (max-width: 760px) {
   body.light-preview .collection-button,
