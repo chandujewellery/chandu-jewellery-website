@@ -311,6 +311,13 @@ body.light-preview .faq details[open] p { color: #756a68 !important; }
   body.light-preview .contact-card p,
   body.light-preview .contact-card address,
   body.light-preview .faq summary { color: #5f4a4b !important; opacity: 1 !important; }
+  body.light-preview p,
+  body.light-preview li,
+  body.light-preview small,
+  body.light-preview .muted,
+  body.light-preview .note,
+  body.light-preview .category p,
+  body.light-preview .card p { color: #4b3b3d !important; opacity: 1 !important; }
 }
 
 /* Theme 3 preview: pearl white and rose gold. */
