@@ -162,6 +162,180 @@ body.light-preview footer { background: #0b2d25 !important; }
   body:has(.mobile-cta) { padding-bottom: 76px; }
 }
 
+/* Reference-site motion pass: subtle, premium and safe for touch devices. */
+@media (prefers-reduced-motion: no-preference) {
+  .shine-image-wrap { position: relative !important; overflow: hidden !important; }
+  .shine-image-wrap > .image-shine {
+    position: absolute;
+    z-index: 3;
+    inset: -35% -45%;
+    pointer-events: none;
+    background: linear-gradient(110deg, transparent 38%, rgba(255,255,255,.08) 43%, rgba(255,255,255,.98) 49%, rgba(255,221,170,.72) 53%, rgba(255,255,255,.14) 59%, transparent 65%);
+    transform: translateX(-75%) rotate(8deg);
+    opacity: 0;
+    animation: product-image-shine 4.5s ease-in-out infinite;
+  }
+  @keyframes product-image-shine {
+    0%, 52% { transform: translateX(-75%) rotate(8deg); opacity: 0; }
+    62% { opacity: .85; }
+    78%, 100% { transform: translateX(75%) rotate(8deg); opacity: 0; }
+  }
+  /* Main hero image: a slow, premium jewellery shine sweep. */
+  body.light-preview .hero-art {
+    position: relative !important;
+    overflow: hidden !important;
+    isolation: isolate;
+    background-image: url('assets/bracelets/Bracelet_7.44g-2.png?v=hero-final') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    box-shadow: 0 24px 55px #8f554433 !important;
+  }
+  body.light-preview .hero-art::after {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset: -25% -35%;
+    pointer-events: none;
+    background: linear-gradient(112deg, transparent 42%, #fff9 49%, #ffe7d055 52%, transparent 59%);
+    transform: translateX(-75%) rotate(8deg);
+    animation: hero-jewellery-shine 6s ease-in-out infinite;
+  }
+  @keyframes hero-jewellery-shine {
+    0%, 58% { transform: translateX(-75%) rotate(8deg); opacity: 0; }
+    66% { opacity: .72; }
+    82%, 100% { transform: translateX(75%) rotate(8deg); opacity: 0; }
+  }
+  body.light-preview .motion-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+  }
+  body.light-preview .motion-reveal.is-visible { opacity: 1; transform: none; }
+  body.light-preview .card,
+  body.light-preview .category,
+  body.light-preview .feature-box,
+  body.light-preview .new-card,
+  body.light-preview .review-card,
+  body.light-preview .enquiry-card {
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  }
+  body.light-preview .card:hover,
+  body.light-preview .category:hover,
+  body.light-preview .feature-box:hover,
+  body.light-preview .new-card:hover,
+  body.light-preview .review-card:hover,
+  body.light-preview .enquiry-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 36px #8f554433 !important;
+    border-color: #d39b8b !important;
+  }
+  body.light-preview .card img,
+  body.light-preview .category img,
+  body.light-preview .collection-photo img,
+  body.light-preview .premium-gallery-card img,
+  body.light-preview .product-card img {
+    transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .35s ease;
+  }
+  body.light-preview .card:hover img,
+  body.light-preview .category:hover img,
+  body.light-preview .collection-photo:hover img,
+  body.light-preview .premium-gallery-card:hover img,
+  body.light-preview .product-card:hover img { transform: scale(1.035); }
+  body.light-preview a, body.light-preview button { transition: background-color .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease; }
+
+  /* Product image treatment from the reference catalogue. */
+  @media (hover: hover) and (pointer: fine) {
+    body.light-preview .product,
+    body.light-preview .product-card,
+    body.light-preview .new-card,
+    body.light-preview .collection-photo {
+      overflow: hidden;
+    }
+    body.light-preview .product-preview,
+    body.light-preview .product-card .image-wrap,
+    body.light-preview .new-card .image-wrap,
+    body.light-preview .collection-photo {
+      overflow: hidden;
+      position: relative;
+    }
+    body.light-preview .product-preview::after,
+    body.light-preview .collection-photo::after,
+    body.light-preview .product-card .image-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 30%, #fff8 48%, transparent 64%);
+      transform: translateX(-120%);
+      transition: transform .7s ease;
+    }
+    body.light-preview .product:hover .product-preview::after,
+    body.light-preview .product-card:hover .image-wrap::after,
+    body.light-preview .collection-photo:hover::after { transform: translateX(120%); }
+    body.light-preview .product:hover .product-preview > img,
+    body.light-preview .product-card:hover img,
+    body.light-preview .new-card:hover img,
+    body.light-preview .collection-photo:hover img {
+      transform: scale(1.055);
+      filter: saturate(1.05) contrast(1.02);
+    }
+
+    /* Apply the same shine treatment to every product/gallery image variant. */
+    body.light-preview #grid .product,
+    body.light-preview .gallery-card,
+    body.light-preview .premium-gallery-card,
+    body.light-preview .collection-card,
+    body.light-preview .extra-card { overflow: hidden; }
+    body.light-preview #grid .product img,
+    body.light-preview .gallery-card img,
+    body.light-preview .premium-gallery-card img,
+    body.light-preview .collection-card img,
+    body.light-preview .extra-card img {
+      transition: transform .55s cubic-bezier(.2,.7,.2,1), filter .35s ease, box-shadow .35s ease;
+    }
+    body.light-preview #grid .product:hover img,
+    body.light-preview .gallery-card:hover img,
+    body.light-preview .premium-gallery-card:hover img,
+    body.light-preview .collection-card:hover img,
+    body.light-preview .extra-card:hover img {
+      transform: scale(1.055);
+      filter: brightness(1.08) saturate(1.08) contrast(1.03);
+    }
+  }
+}
+
+/* Touch devices: give the same image feedback while pressing a product card. */
+@media (hover: none), (pointer: coarse) {
+  .shine-image-wrap > .image-shine { animation-duration: 7s; }
+  body.light-preview #grid .product,
+  body.light-preview .product-card,
+  body.light-preview .gallery-card,
+  body.light-preview .premium-gallery-card,
+  body.light-preview .collection-card,
+  body.light-preview .collection-photo,
+  body.light-preview .extra-card { overflow: hidden; }
+  body.light-preview #grid .product img,
+  body.light-preview .product-card img,
+  body.light-preview .gallery-card img,
+  body.light-preview .premium-gallery-card img,
+  body.light-preview .collection-card img,
+  body.light-preview .collection-photo img,
+  body.light-preview .extra-card img {
+    transition: transform .35s ease, filter .35s ease;
+  }
+  body.light-preview #grid .product:active img,
+  body.light-preview .product-card:active img,
+  body.light-preview .gallery-card:active img,
+  body.light-preview .premium-gallery-card:active img,
+  body.light-preview .collection-card:active img,
+  body.light-preview .collection-photo:active img,
+  body.light-preview .extra-card:active img {
+    transform: scale(1.035);
+    filter: brightness(1.06) saturate(1.06);
+  }
+}
+
 /* Final site-wide Pearl White + Rose Gold pass.  These sections are injected
    by scripts after the main layout, so they need explicit palette rules. */
 body.light-preview .extra-section,
@@ -345,6 +519,42 @@ body.light-preview .strip { background: #b47768 !important; }
 body.light-preview .contact { background: linear-gradient(135deg,#f0d9d2,#ead0c8) !important; }
 body.light-preview .contact h2, body.light-preview .contact p { color: #5a3038 !important; }
 body.light-preview footer { background: #5a3038 !important; }
+
+body.light-preview ::selection {
+  background: #d9a28f !important;
+  color: #4b3035 !important;
+}
+
+/* Chat launcher contrast on the pearl theme. */
+body.light-preview .chatbot-launcher,
+body.light-preview .chat-launcher,
+body.light-preview [class*="chat-with"] {
+  background: #b47768 !important;
+  color: #fffaf8 !important;
+  border: 1px solid #9b6257 !important;
+  box-shadow: 0 10px 26px #5a303855 !important;
+  font-weight: 800 !important;
+}
+body.light-preview .chatbot-launcher:hover,
+body.light-preview .chat-launcher:hover,
+body.light-preview [class*="chat-with"]:hover { background: #965d55 !important; color: #fff !important; }
+body.light-preview .chatbot-panel {
+  background: #fffaf7 !important;
+  color: #4b3035 !important;
+  border-color: #d39b8b !important;
+}
+body.light-preview .chatbot-head { background: #fffaf7 !important; color: #4b3035 !important; }
+body.light-preview .chatbot-head strong { color: #4b3035 !important; }
+body.light-preview .chatbot-msg { background: #fffaf7 !important; color: #4b3035 !important; }
+body.light-preview .chatbot-options button,
+body.light-preview .chatbot-browse {
+  color: #8f5d55 !important;
+  border-color: #d39b8b !important;
+  background: #fffaf7 !important;
+}
+body.light-preview .chatbot-options button:hover,
+body.light-preview .chatbot-browse:hover { background: #b47768 !important; color: #fff !important; }
+body.light-preview .chatbot-note { color: #756a68 !important; }
 
 /* Apply the same palette to the lower homepage sections. */
 body.light-preview #new-arrivals,

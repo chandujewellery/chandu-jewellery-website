@@ -95,6 +95,32 @@ document.addEventListener('DOMContentLoaded', () => {
   document.querySelectorAll('#grid .product-more').forEach((details) => details.remove());
 });
 
+// Add a visible light streak to every product/gallery image wrapper.
+document.addEventListener('DOMContentLoaded', () => {
+  const images = document.querySelectorAll('#grid .product img, .card img, .category img, .collection-card img, .gallery-card img, .premium-gallery-card img, .new-card img, .extra-card img');
+  images.forEach((img) => {
+    const parent = img.parentElement;
+    if (!parent || parent.querySelector('.image-shine')) return;
+    parent.classList.add('shine-image-wrap');
+    const shine = document.createElement('span');
+    shine.className = 'image-shine';
+    shine.setAttribute('aria-hidden', 'true');
+    parent.appendChild(shine);
+  });
+});
+
+// Small scroll-reveal pass inspired by the local reference site.
+document.addEventListener('DOMContentLoaded', () => {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const targets = document.querySelectorAll('main > section, main > .section, .card, .category, .feature-box, .new-card, .review-card, .enquiry-card, .premium-gallery-card, .product-card');
+  if (!targets.length || !('IntersectionObserver' in window)) return;
+  targets.forEach((el, index) => { el.classList.add('motion-reveal'); el.style.transitionDelay = Math.min(index % 4, 3) * 70 + 'ms'; });
+  const observer = new IntersectionObserver((entries) => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+  }), { threshold: .12, rootMargin: '0px 0px -30px' });
+  targets.forEach(el => observer.observe(el));
+});
+
 // Keep newly added catalogue sections available in the category selector.
 document.addEventListener('DOMContentLoaded', () => {
   const select = document.querySelector('.product-controls select');
