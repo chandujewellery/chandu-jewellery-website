@@ -56,5 +56,79 @@
   }
   document.getElementById('back').href = 'catalogue.html?category=' + encodeURIComponent(category);
   document.getElementById('enquire').href = data.whatsapp(data.enquiry(category, [name]));
+
+  const shareButton = document.getElementById('share-product');
+  const shareStatus = document.getElementById('share-status');
+  const productUrl = new URL(location.href);
+  productUrl.hash = '';
+  const setShareStatus = message => {
+    if (shareStatus) shareStatus.textContent = message;
+  };
+  const copyProductLink = async () => {
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(productUrl.href);
+        return true;
+      } catch (error) { /* Use the input fallback below. */ }
+    }
+    const input = document.createElement('input');
+    input.value = productUrl.href;
+    input.setAttribute('readonly', '');
+    input.style.position = 'fixed'; input.style.opacity = '0';
+    document.body.appendChild(input); input.select();
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch (error) { /* Clipboard is unavailable. */ }
+    input.remove();
+    return copied;
+  };
+  shareButton?.addEventListener('click', async () => {
+    try {
+      if (typeof navigator.share === 'function') {
+        await navigator.share({title: name + ' | Chandu Jewellery', text: 'View this silver product from Chandu Jewellery.', url: productUrl.href});
+        setShareStatus('Share sheet opened.');
+      } else if (await copyProductLink()) {
+        setShareStatus('Product link copied.');
+      } else {
+        setShareStatus('Copy this link: ' + productUrl.href);
+      }
+    } catch (error) {
+      if (error?.name !== 'AbortError') setShareStatus('Could not share. Please copy the page link.');
+    }
+  });
+
+  const relatedGrid = document.getElementById('related-grid');
+  const relatedSection = document.getElementById('related-products');
+  if (relatedGrid && relatedSection) {
+    const related = [];
+    const seen = new Set([category + '/' + name]);
+    const addRelated = (relatedCategory, relatedItem) => {
+      const relatedName = relatedItem[0];
+      const key = relatedCategory + '/' + relatedName;
+      if (related.length >= 3 || seen.has(key)) return;
+      seen.add(key);
+      related.push({category: relatedCategory, set: data.categories[relatedCategory], name: relatedName, image: relatedItem[1]});
+    };
+    (set.items || []).forEach(item => addRelated(category, item));
+    Object.entries(data.categories).forEach(([relatedCategory, relatedSet]) => {
+      if (relatedCategory !== category) (relatedSet.items || []).forEach(item => addRelated(relatedCategory, item));
+    });
+    related.forEach(({category: relatedCategory, set: relatedSet, name: relatedName, image: relatedImage}) => {
+      const card = document.createElement('a');
+      card.className = 'related-card';
+      card.href = data.link(relatedCategory, relatedName);
+      const image = document.createElement('img');
+      image.src = 'assets/' + relatedImage;
+      image.alt = relatedName;
+      image.loading = 'lazy';
+      const body = document.createElement('span'); body.className = 'related-card-body';
+      const categoryLabel = document.createElement('span'); categoryLabel.className = 'related-card-category'; categoryLabel.textContent = relatedSet.title;
+      const title = document.createElement('h3'); title.textContent = relatedName;
+      const weight = document.createElement('span'); weight.className = 'related-card-weight';
+      const relatedWeight = relatedName.match(/([\d.]+)\s*g/i)?.[1];
+      weight.textContent = 'Weight: ' + (data.details(relatedCategory, relatedName).weight || (relatedWeight ? relatedWeight + ' grams' : 'Confirm with store'));
+      body.append(categoryLabel, title, weight); card.append(image, body); relatedGrid.appendChild(card);
+    });
+    relatedSection.hidden = related.length === 0;
+  }
   document.getElementById('detail').hidden = false;
 })();

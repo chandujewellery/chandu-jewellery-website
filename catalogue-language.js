@@ -8,7 +8,7 @@
     'Search products...':'ఉత్పత్తులను వెతకండి...', 'Choose category':'వర్గాన్ని ఎంచుకోండి',
     'Product details':'ఉత్పత్తి వివరాలు', 'Weight: available on request':'బరువు అడిగినప్పుడు తెలియజేస్తాము',
     'View product details':'ఉత్పత్తి వివరాలు చూడండి',
-    'NEW ARRIVAL':'కొత్త రాక', 'AVAILABLE':'అందుబాటులో ఉంది', 'You may also like':'మీకు ఇవి కూడా నచ్చవచ్చు',
+    'NEW ARRIVAL':'కొత్త రాక', 'AVAILABLE':'అందుబాటులో ఉంది', 'You may also like':'మీకు ఇవి కూడా నచ్చవచ్చు', 'More silver stories':'మరిన్ని వెండి డిజైన్లు', 'Explore similar silver designs before sending your enquiry.':'విచారణ పంపే ముందు ఇలాంటి వెండి డిజైన్లను చూడండి.', 'Share product':'ఉత్పత్తిని షేర్ చేయండి', 'Product link copied.':'ఉత్పత్తి లింక్ కాపీ అయింది.',
     'Explore another silver collection before sending your enquiry. You can select multiple products and send them together on WhatsApp.':'విచారణ పంపే ముందు మరో వెండి కలెక్షన్ చూడండి. అనేక ఉత్పత్తులను ఎంచుకుని WhatsAppలో పంపవచ్చు.',
     'Back to home':'హోమ్‌కు తిరిగి వెళ్లండి', 'We are here to help':'మీకు సహాయం చేయడానికి',
     'Contact us for your silver story.':'మీ వెండి ఆభరణాల కోసం మమ్మల్ని సంప్రదించండి.',

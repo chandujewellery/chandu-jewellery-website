@@ -22,8 +22,8 @@ Updated: 24 December 2026
 
 - Add a polished product quick-view modal with image zoom.
 - Add recently viewed products.
-- Add product recommendations with clickable related products.
-- Add product sharing button with exact product link.
+- [x] Add product recommendations with clickable related products.
+- [x] Add product sharing button with exact product link.
 - Add customer review/rating display after genuine reviews are available.
 - Improve mobile testing across homepage, catalogue, wishlist, chatbot and WhatsApp flow.
 - Finish Telugu translations for every remaining FAQ, offers, enquiry and dashboard-facing section.
